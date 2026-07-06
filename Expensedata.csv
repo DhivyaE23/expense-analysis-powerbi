@@ -1,0 +1,1001 @@
+Transaction_ID,Date,User_ID,Category,Sub_Category,Amount,Payment_Mode,City,Month,Expense_Type
+TXN0001,2025-01-13,U163,Healthcare,Medicine,2353,Credit Card,Bangalore,January,Essential
+TXN0002,2025-12-13,U123,Healthcare,Medicine,4567,Cash,Chennai,December,Essential
+TXN0003,2025-04-22,U230,Food,Restaurant,2005,UPI,Delhi,April,Non-Essential
+TXN0004,2025-11-29,U208,Travel,Bus,4564,Credit Card,Mumbai,November,Essential
+TXN0005,2025-01-04,U279,Entertainment,Games,1407,Cash,Hyderabad,January,Non-Essential
+TXN0006,2025-04-21,U127,Shopping,Clothing,2857,UPI,Mumbai,April,Non-Essential
+TXN0007,2025-06-26,U112,Food,Groceries,2266,Cash,Delhi,June,Non-Essential
+TXN0008,2025-02-10,U176,Food,Groceries,4622,Debit Card,Delhi,February,Non-Essential
+TXN0009,2025-02-05,U270,Travel,Bus,475,Credit Card,Hyderabad,February,Essential
+TXN0010,2025-02-21,U172,Food,Restaurant,3213,Cash,Hyderabad,February,Non-Essential
+TXN0011,2025-07-01,U272,Travel,Taxi,1816,Debit Card,Chennai,July,Essential
+TXN0012,2025-03-29,U287,Entertainment,Streaming,4475,Credit Card,Bangalore,March,Non-Essential
+TXN0013,2025-05-19,U157,Bills,Water,4662,Debit Card,Chennai,May,Essential
+TXN0014,2025-06-11,U169,Travel,Fuel,3386,UPI,Bangalore,June,Essential
+TXN0015,2025-06-11,U268,Entertainment,Streaming,1841,Cash,Mumbai,June,Non-Essential
+TXN0016,2025-03-15,U136,Healthcare,Doctor,2269,Credit Card,Delhi,March,Essential
+TXN0017,2025-10-27,U250,Entertainment,Games,3609,Cash,Hyderabad,October,Non-Essential
+TXN0018,2025-09-18,U124,Travel,Fuel,4142,UPI,Chennai,September,Essential
+TXN0019,2025-03-23,U253,Travel,Bus,3558,UPI,Mumbai,March,Essential
+TXN0020,2025-08-28,U165,Bills,Internet,4434,UPI,Chennai,August,Essential
+TXN0021,2025-05-17,U129,Healthcare,Insurance,2886,Debit Card,Mumbai,May,Essential
+TXN0022,2025-01-02,U229,Travel,Taxi,2257,Credit Card,Delhi,January,Essential
+TXN0023,2025-06-02,U256,Food,Cafe,4258,Credit Card,Bangalore,June,Non-Essential
+TXN0024,2025-10-04,U101,Shopping,Clothing,4444,Debit Card,Mumbai,October,Non-Essential
+TXN0025,2025-07-05,U162,Food,Restaurant,2619,UPI,Bangalore,July,Non-Essential
+TXN0026,2025-02-13,U118,Entertainment,Movies,4081,Credit Card,Bangalore,February,Non-Essential
+TXN0027,2025-10-09,U168,Healthcare,Doctor,1452,Cash,Bangalore,October,Essential
+TXN0028,2025-12-20,U283,Entertainment,Streaming,1747,Debit Card,Mumbai,December,Non-Essential
+TXN0029,2025-07-11,U233,Healthcare,Insurance,3688,Cash,Chennai,July,Essential
+TXN0030,2025-02-02,U106,Travel,Fuel,2869,Credit Card,Delhi,February,Essential
+TXN0031,2025-02-06,U159,Travel,Fuel,582,UPI,Chennai,February,Essential
+TXN0032,2025-02-06,U161,Education,Course,4311,Debit Card,Mumbai,February,Essential
+TXN0033,2025-03-09,U248,Travel,Bus,4777,Cash,Bangalore,March,Essential
+TXN0034,2025-07-28,U125,Education,Course,1659,UPI,Mumbai,July,Essential
+TXN0035,2025-07-30,U287,Shopping,Electronics,3925,UPI,Chennai,July,Non-Essential
+TXN0036,2025-06-23,U164,Food,Groceries,995,Credit Card,Bangalore,June,Non-Essential
+TXN0037,2025-03-13,U147,Entertainment,Games,3556,Debit Card,Mumbai,March,Non-Essential
+TXN0038,2025-08-15,U126,Travel,Fuel,4608,UPI,Delhi,August,Essential
+TXN0039,2025-02-17,U143,Education,Books,2036,Cash,Mumbai,February,Essential
+TXN0040,2025-07-25,U143,Bills,Electricity,580,Cash,Chennai,July,Essential
+TXN0041,2025-08-21,U209,Bills,Water,2436,Cash,Bangalore,August,Essential
+TXN0042,2025-04-22,U249,Travel,Taxi,579,UPI,Hyderabad,April,Essential
+TXN0043,2025-10-27,U229,Food,Restaurant,4005,Credit Card,Chennai,October,Non-Essential
+TXN0044,2025-04-06,U253,Entertainment,Movies,661,UPI,Bangalore,April,Non-Essential
+TXN0045,2025-10-19,U249,Bills,Electricity,2116,UPI,Delhi,October,Essential
+TXN0046,2025-12-03,U245,Food,Groceries,4881,Debit Card,Hyderabad,December,Non-Essential
+TXN0047,2025-06-10,U168,Travel,Bus,2055,Cash,Bangalore,June,Essential
+TXN0048,2025-06-03,U181,Healthcare,Insurance,3845,UPI,Chennai,June,Essential
+TXN0049,2025-10-16,U119,Bills,Internet,919,Credit Card,Delhi,October,Essential
+TXN0050,2025-06-28,U163,Shopping,Clothing,663,Debit Card,Hyderabad,June,Non-Essential
+TXN0051,2025-10-06,U257,Travel,Taxi,2578,UPI,Delhi,October,Essential
+TXN0052,2025-02-23,U168,Shopping,Accessories,1200,UPI,Chennai,February,Non-Essential
+TXN0053,2025-03-21,U173,Healthcare,Insurance,2331,Credit Card,Hyderabad,March,Essential
+TXN0054,2025-11-21,U230,Travel,Bus,2262,Cash,Hyderabad,November,Essential
+TXN0055,2025-02-17,U171,Education,Books,3569,UPI,Chennai,February,Essential
+TXN0056,2025-11-23,U142,Shopping,Clothing,2245,Cash,Delhi,November,Non-Essential
+TXN0057,2025-10-15,U129,Healthcare,Doctor,179,UPI,Bangalore,October,Essential
+TXN0058,2025-07-09,U242,Entertainment,Movies,4871,Credit Card,Mumbai,July,Non-Essential
+TXN0059,2025-06-07,U111,Travel,Fuel,3087,Debit Card,Bangalore,June,Essential
+TXN0060,2025-12-08,U191,Healthcare,Medicine,942,Cash,Delhi,December,Essential
+TXN0061,2025-05-02,U146,Healthcare,Medicine,1431,Cash,Chennai,May,Essential
+TXN0062,2025-06-20,U272,Travel,Bus,3472,Credit Card,Hyderabad,June,Essential
+TXN0063,2025-02-25,U110,Travel,Bus,3233,Cash,Bangalore,February,Essential
+TXN0064,2025-06-29,U159,Travel,Taxi,2600,Credit Card,Chennai,June,Essential
+TXN0065,2025-07-24,U172,Healthcare,Medicine,2789,UPI,Hyderabad,July,Essential
+TXN0066,2025-09-18,U274,Shopping,Accessories,3374,Debit Card,Chennai,September,Non-Essential
+TXN0067,2025-04-02,U168,Food,Groceries,4856,UPI,Chennai,April,Non-Essential
+TXN0068,2025-06-26,U212,Entertainment,Games,2669,UPI,Mumbai,June,Non-Essential
+TXN0069,2025-05-11,U282,Entertainment,Movies,463,Cash,Chennai,May,Non-Essential
+TXN0070,2025-12-18,U194,Entertainment,Streaming,1714,Cash,Chennai,December,Non-Essential
+TXN0071,2025-11-16,U270,Healthcare,Doctor,2671,UPI,Hyderabad,November,Essential
+TXN0072,2025-12-08,U184,Entertainment,Games,3445,Cash,Hyderabad,December,Non-Essential
+TXN0073,2025-04-09,U271,Entertainment,Movies,3544,Cash,Bangalore,April,Non-Essential
+TXN0074,2025-06-04,U241,Entertainment,Streaming,3426,UPI,Hyderabad,June,Non-Essential
+TXN0075,2025-08-09,U256,Shopping,Clothing,4851,Debit Card,Mumbai,August,Non-Essential
+TXN0076,2025-12-12,U231,Bills,Water,1850,Cash,Bangalore,December,Essential
+TXN0077,2025-05-26,U270,Healthcare,Medicine,4322,Debit Card,Chennai,May,Essential
+TXN0078,2025-12-11,U158,Education,Books,2642,Credit Card,Bangalore,December,Essential
+TXN0079,2025-05-06,U257,Food,Restaurant,3992,UPI,Mumbai,May,Non-Essential
+TXN0080,2025-10-22,U284,Bills,Internet,1692,Cash,Mumbai,October,Essential
+TXN0081,2025-03-17,U293,Bills,Electricity,145,UPI,Mumbai,March,Essential
+TXN0082,2025-12-23,U219,Travel,Fuel,4343,UPI,Delhi,December,Essential
+TXN0083,2025-08-22,U219,Travel,Fuel,1192,Debit Card,Mumbai,August,Essential
+TXN0084,2025-09-16,U241,Entertainment,Streaming,3595,Cash,Bangalore,September,Non-Essential
+TXN0085,2025-08-19,U293,Healthcare,Doctor,2223,Credit Card,Hyderabad,August,Essential
+TXN0086,2025-09-06,U171,Education,Stationery,2059,Cash,Chennai,September,Essential
+TXN0087,2025-05-01,U186,Healthcare,Doctor,2325,Debit Card,Delhi,May,Essential
+TXN0088,2025-03-19,U199,Food,Restaurant,1994,Credit Card,Bangalore,March,Non-Essential
+TXN0089,2025-07-28,U239,Food,Groceries,2810,Cash,Mumbai,July,Non-Essential
+TXN0090,2025-08-04,U298,Food,Restaurant,3290,UPI,Delhi,August,Non-Essential
+TXN0091,2025-01-04,U177,Bills,Water,2981,Cash,Mumbai,January,Essential
+TXN0092,2025-10-07,U225,Entertainment,Streaming,1906,Credit Card,Hyderabad,October,Non-Essential
+TXN0093,2025-01-15,U187,Bills,Water,3285,Cash,Bangalore,January,Essential
+TXN0094,2025-03-07,U107,Education,Course,4475,Cash,Delhi,March,Essential
+TXN0095,2025-01-14,U265,Entertainment,Streaming,787,Cash,Bangalore,January,Non-Essential
+TXN0096,2025-04-04,U167,Education,Course,511,Cash,Hyderabad,April,Essential
+TXN0097,2025-06-17,U295,Travel,Taxi,2864,Cash,Hyderabad,June,Essential
+TXN0098,2025-05-10,U221,Education,Course,770,UPI,Delhi,May,Essential
+TXN0099,2025-04-25,U300,Food,Groceries,662,UPI,Chennai,April,Non-Essential
+TXN0100,2025-01-11,U162,Travel,Fuel,1348,Credit Card,Mumbai,January,Essential
+TXN0101,2025-10-16,U220,Healthcare,Medicine,1885,Debit Card,Hyderabad,October,Essential
+TXN0102,2025-11-07,U300,Travel,Bus,1038,Credit Card,Hyderabad,November,Essential
+TXN0103,2025-01-14,U248,Food,Cafe,2655,Cash,Mumbai,January,Non-Essential
+TXN0104,2025-02-08,U277,Healthcare,Medicine,4950,Credit Card,Chennai,February,Essential
+TXN0105,2025-12-17,U245,Healthcare,Doctor,1091,UPI,Hyderabad,December,Essential
+TXN0106,2025-12-05,U118,Entertainment,Games,3135,Debit Card,Chennai,December,Non-Essential
+TXN0107,2025-09-08,U211,Education,Course,964,Debit Card,Mumbai,September,Essential
+TXN0108,2025-08-11,U288,Healthcare,Medicine,1542,Debit Card,Delhi,August,Essential
+TXN0109,2025-09-05,U212,Education,Stationery,3908,Debit Card,Hyderabad,September,Essential
+TXN0110,2025-02-14,U216,Education,Books,2384,Credit Card,Mumbai,February,Essential
+TXN0111,2025-12-09,U187,Entertainment,Streaming,3204,UPI,Mumbai,December,Non-Essential
+TXN0112,2025-04-04,U155,Education,Course,4094,Debit Card,Hyderabad,April,Essential
+TXN0113,2025-11-02,U243,Shopping,Electronics,2363,UPI,Delhi,November,Non-Essential
+TXN0114,2025-05-04,U226,Travel,Fuel,3429,Credit Card,Mumbai,May,Essential
+TXN0115,2025-09-09,U105,Healthcare,Insurance,3771,UPI,Hyderabad,September,Essential
+TXN0116,2025-12-21,U179,Travel,Taxi,2093,Debit Card,Mumbai,December,Essential
+TXN0117,2025-06-26,U291,Entertainment,Streaming,3585,Debit Card,Hyderabad,June,Non-Essential
+TXN0118,2025-05-19,U165,Healthcare,Doctor,2611,Credit Card,Chennai,May,Essential
+TXN0119,2025-06-11,U291,Healthcare,Medicine,1079,Credit Card,Bangalore,June,Essential
+TXN0120,2025-09-05,U286,Travel,Bus,2365,Debit Card,Chennai,September,Essential
+TXN0121,2025-06-01,U193,Education,Books,1963,Credit Card,Hyderabad,June,Essential
+TXN0122,2025-10-01,U171,Food,Cafe,1136,UPI,Chennai,October,Non-Essential
+TXN0123,2025-12-24,U264,Entertainment,Games,1134,Cash,Chennai,December,Non-Essential
+TXN0124,2025-10-21,U221,Education,Books,2429,Cash,Mumbai,October,Essential
+TXN0125,2025-01-27,U223,Shopping,Clothing,2168,UPI,Chennai,January,Non-Essential
+TXN0126,2025-02-07,U262,Bills,Water,4826,UPI,Bangalore,February,Essential
+TXN0127,2025-06-05,U164,Travel,Bus,797,UPI,Delhi,June,Essential
+TXN0128,2025-11-07,U259,Education,Course,4983,Credit Card,Delhi,November,Essential
+TXN0129,2025-08-15,U251,Bills,Water,2535,Cash,Hyderabad,August,Essential
+TXN0130,2025-01-31,U296,Entertainment,Streaming,912,Credit Card,Bangalore,January,Non-Essential
+TXN0131,2025-02-11,U162,Shopping,Accessories,1386,Credit Card,Delhi,February,Non-Essential
+TXN0132,2025-01-02,U216,Food,Restaurant,3446,Cash,Hyderabad,January,Non-Essential
+TXN0133,2025-05-28,U280,Food,Restaurant,2416,Cash,Chennai,May,Non-Essential
+TXN0134,2025-05-16,U270,Healthcare,Medicine,4931,Credit Card,Mumbai,May,Essential
+TXN0135,2025-04-26,U169,Food,Cafe,1320,Credit Card,Chennai,April,Non-Essential
+TXN0136,2025-06-07,U292,Food,Restaurant,4974,Debit Card,Mumbai,June,Non-Essential
+TXN0137,2025-12-19,U280,Food,Groceries,2591,Cash,Hyderabad,December,Non-Essential
+TXN0138,2025-09-10,U121,Entertainment,Streaming,3686,UPI,Mumbai,September,Non-Essential
+TXN0139,2025-11-06,U107,Healthcare,Doctor,2151,UPI,Bangalore,November,Essential
+TXN0140,2025-10-28,U296,Healthcare,Insurance,269,Debit Card,Delhi,October,Essential
+TXN0141,2025-08-29,U267,Food,Restaurant,4351,Cash,Hyderabad,August,Non-Essential
+TXN0142,2025-08-12,U124,Travel,Bus,4128,Cash,Hyderabad,August,Essential
+TXN0143,2025-06-14,U142,Bills,Water,956,Debit Card,Mumbai,June,Essential
+TXN0144,2025-05-28,U295,Healthcare,Doctor,3380,UPI,Mumbai,May,Essential
+TXN0145,2025-05-10,U130,Food,Groceries,2748,Cash,Delhi,May,Non-Essential
+TXN0146,2025-12-03,U219,Education,Books,4544,Cash,Chennai,December,Essential
+TXN0147,2025-07-05,U261,Travel,Bus,4183,Cash,Chennai,July,Essential
+TXN0148,2025-10-09,U174,Travel,Taxi,1173,Cash,Mumbai,October,Essential
+TXN0149,2025-11-19,U282,Food,Restaurant,2060,Credit Card,Hyderabad,November,Non-Essential
+TXN0150,2025-10-10,U124,Entertainment,Movies,3442,Credit Card,Chennai,October,Non-Essential
+TXN0151,2025-11-28,U228,Bills,Electricity,1361,Debit Card,Delhi,November,Essential
+TXN0152,2025-08-01,U221,Healthcare,Doctor,4052,Credit Card,Mumbai,August,Essential
+TXN0153,2025-07-16,U254,Entertainment,Movies,1661,Credit Card,Chennai,July,Non-Essential
+TXN0154,2025-06-24,U169,Shopping,Electronics,4259,UPI,Hyderabad,June,Non-Essential
+TXN0155,2025-10-28,U269,Healthcare,Doctor,4850,Cash,Bangalore,October,Essential
+TXN0156,2025-09-05,U186,Bills,Internet,2927,Cash,Mumbai,September,Essential
+TXN0157,2025-12-24,U247,Shopping,Clothing,2056,Cash,Bangalore,December,Non-Essential
+TXN0158,2025-01-23,U291,Education,Course,2706,Cash,Mumbai,January,Essential
+TXN0159,2025-11-30,U227,Bills,Internet,1346,UPI,Bangalore,November,Essential
+TXN0160,2025-06-19,U213,Entertainment,Streaming,922,UPI,Delhi,June,Non-Essential
+TXN0161,2025-03-15,U268,Bills,Electricity,3458,Credit Card,Chennai,March,Essential
+TXN0162,2025-06-23,U267,Bills,Water,3356,UPI,Hyderabad,June,Essential
+TXN0163,2025-10-01,U182,Education,Stationery,3213,Cash,Delhi,October,Essential
+TXN0164,2025-02-05,U262,Food,Cafe,2023,Debit Card,Bangalore,February,Non-Essential
+TXN0165,2025-08-11,U295,Healthcare,Medicine,906,UPI,Mumbai,August,Essential
+TXN0166,2025-06-03,U112,Travel,Bus,337,Debit Card,Chennai,June,Essential
+TXN0167,2025-07-11,U138,Shopping,Electronics,3628,Credit Card,Delhi,July,Non-Essential
+TXN0168,2025-12-16,U144,Bills,Internet,1575,Credit Card,Chennai,December,Essential
+TXN0169,2025-11-14,U228,Entertainment,Games,2072,Credit Card,Bangalore,November,Non-Essential
+TXN0170,2025-05-11,U166,Bills,Internet,3864,UPI,Mumbai,May,Essential
+TXN0171,2025-10-07,U119,Shopping,Accessories,1394,Cash,Hyderabad,October,Non-Essential
+TXN0172,2025-11-24,U277,Entertainment,Games,3575,Debit Card,Mumbai,November,Non-Essential
+TXN0173,2025-04-12,U224,Education,Course,3251,UPI,Bangalore,April,Essential
+TXN0174,2025-07-03,U176,Bills,Internet,4808,Debit Card,Chennai,July,Essential
+TXN0175,2025-07-22,U103,Education,Stationery,2348,UPI,Delhi,July,Essential
+TXN0176,2025-05-27,U256,Healthcare,Doctor,1985,Debit Card,Bangalore,May,Essential
+TXN0177,2025-11-14,U274,Healthcare,Medicine,2153,Credit Card,Chennai,November,Essential
+TXN0178,2025-01-21,U213,Healthcare,Insurance,2630,UPI,Delhi,January,Essential
+TXN0179,2025-03-09,U176,Shopping,Accessories,838,Debit Card,Mumbai,March,Non-Essential
+TXN0180,2025-03-09,U194,Travel,Fuel,4518,Debit Card,Bangalore,March,Essential
+TXN0181,2025-06-01,U130,Shopping,Electronics,2874,Cash,Chennai,June,Non-Essential
+TXN0182,2025-12-13,U243,Travel,Fuel,3355,Debit Card,Chennai,December,Essential
+TXN0183,2025-01-08,U238,Education,Course,2266,UPI,Mumbai,January,Essential
+TXN0184,2025-12-11,U250,Shopping,Accessories,2247,Cash,Hyderabad,December,Non-Essential
+TXN0185,2025-04-30,U107,Food,Cafe,3962,Debit Card,Delhi,April,Non-Essential
+TXN0186,2025-02-02,U280,Travel,Bus,3903,Debit Card,Mumbai,February,Essential
+TXN0187,2025-01-24,U178,Food,Restaurant,404,Cash,Chennai,January,Non-Essential
+TXN0188,2025-10-03,U200,Food,Restaurant,1211,Cash,Hyderabad,October,Non-Essential
+TXN0189,2025-12-23,U208,Healthcare,Insurance,4525,Credit Card,Mumbai,December,Essential
+TXN0190,2025-09-08,U172,Healthcare,Medicine,3443,UPI,Hyderabad,September,Essential
+TXN0191,2025-08-16,U193,Travel,Taxi,2034,UPI,Hyderabad,August,Essential
+TXN0192,2025-07-03,U202,Entertainment,Streaming,596,Debit Card,Bangalore,July,Non-Essential
+TXN0193,2025-02-16,U265,Food,Groceries,1837,UPI,Chennai,February,Non-Essential
+TXN0194,2025-05-05,U245,Education,Course,1131,Credit Card,Chennai,May,Essential
+TXN0195,2025-04-17,U156,Education,Stationery,4903,Credit Card,Hyderabad,April,Essential
+TXN0196,2025-11-02,U171,Education,Books,123,Credit Card,Bangalore,November,Essential
+TXN0197,2025-03-31,U270,Entertainment,Games,1000,UPI,Bangalore,March,Non-Essential
+TXN0198,2025-05-02,U183,Food,Groceries,4923,UPI,Bangalore,May,Non-Essential
+TXN0199,2025-03-06,U235,Shopping,Clothing,3548,UPI,Chennai,March,Non-Essential
+TXN0200,2025-07-05,U252,Bills,Water,4304,UPI,Mumbai,July,Essential
+TXN0201,2025-11-11,U287,Entertainment,Movies,455,Debit Card,Mumbai,November,Non-Essential
+TXN0202,2025-02-01,U203,Healthcare,Medicine,4023,Cash,Chennai,February,Essential
+TXN0203,2025-08-16,U121,Bills,Internet,702,Debit Card,Delhi,August,Essential
+TXN0204,2025-03-06,U260,Travel,Fuel,2352,Debit Card,Mumbai,March,Essential
+TXN0205,2025-05-31,U230,Entertainment,Streaming,3816,Cash,Chennai,May,Non-Essential
+TXN0206,2025-02-28,U285,Education,Stationery,4616,Credit Card,Mumbai,February,Essential
+TXN0207,2025-07-31,U217,Bills,Electricity,2876,Cash,Mumbai,July,Essential
+TXN0208,2025-06-10,U181,Healthcare,Medicine,3596,Debit Card,Hyderabad,June,Essential
+TXN0209,2025-08-31,U124,Travel,Bus,649,UPI,Chennai,August,Essential
+TXN0210,2025-07-10,U243,Bills,Electricity,1165,UPI,Delhi,July,Essential
+TXN0211,2025-06-18,U206,Entertainment,Streaming,1101,Debit Card,Mumbai,June,Non-Essential
+TXN0212,2025-01-27,U254,Education,Stationery,2456,Debit Card,Hyderabad,January,Essential
+TXN0213,2025-09-17,U140,Food,Cafe,1842,Cash,Bangalore,September,Non-Essential
+TXN0214,2025-06-29,U195,Education,Books,4656,UPI,Hyderabad,June,Essential
+TXN0215,2025-08-08,U297,Entertainment,Movies,4695,UPI,Delhi,August,Non-Essential
+TXN0216,2025-05-17,U147,Healthcare,Insurance,337,Debit Card,Hyderabad,May,Essential
+TXN0217,2025-01-04,U137,Shopping,Electronics,1586,Cash,Chennai,January,Non-Essential
+TXN0218,2025-11-21,U124,Travel,Bus,351,Credit Card,Mumbai,November,Essential
+TXN0219,2025-06-24,U195,Bills,Water,1389,Debit Card,Hyderabad,June,Essential
+TXN0220,2025-11-02,U114,Education,Stationery,795,Credit Card,Bangalore,November,Essential
+TXN0221,2025-01-26,U170,Education,Stationery,768,Cash,Mumbai,January,Essential
+TXN0222,2025-08-15,U170,Bills,Internet,3492,Credit Card,Delhi,August,Essential
+TXN0223,2025-08-09,U173,Food,Groceries,1008,Cash,Delhi,August,Non-Essential
+TXN0224,2025-01-24,U202,Healthcare,Doctor,1906,UPI,Chennai,January,Essential
+TXN0225,2025-04-19,U296,Travel,Taxi,1224,Debit Card,Hyderabad,April,Essential
+TXN0226,2025-01-04,U292,Shopping,Clothing,4174,Cash,Bangalore,January,Non-Essential
+TXN0227,2025-09-30,U229,Travel,Taxi,1985,Debit Card,Chennai,September,Essential
+TXN0228,2025-01-22,U105,Bills,Internet,3673,Cash,Chennai,January,Essential
+TXN0229,2025-10-22,U247,Education,Course,3616,Cash,Mumbai,October,Essential
+TXN0230,2025-07-27,U184,Shopping,Clothing,270,Credit Card,Delhi,July,Non-Essential
+TXN0231,2025-07-05,U212,Bills,Internet,821,UPI,Bangalore,July,Essential
+TXN0232,2025-07-25,U121,Bills,Internet,4392,Cash,Hyderabad,July,Essential
+TXN0233,2025-04-24,U300,Healthcare,Doctor,2828,Credit Card,Chennai,April,Essential
+TXN0234,2025-02-28,U231,Entertainment,Streaming,4446,Credit Card,Hyderabad,February,Non-Essential
+TXN0235,2025-11-27,U161,Shopping,Accessories,1309,UPI,Bangalore,November,Non-Essential
+TXN0236,2025-03-30,U295,Shopping,Clothing,1352,UPI,Bangalore,March,Non-Essential
+TXN0237,2025-09-10,U294,Education,Stationery,3900,Cash,Delhi,September,Essential
+TXN0238,2025-11-16,U261,Healthcare,Insurance,2747,Debit Card,Bangalore,November,Essential
+TXN0239,2025-08-29,U262,Bills,Electricity,3722,Debit Card,Hyderabad,August,Essential
+TXN0240,2025-06-30,U119,Entertainment,Movies,4256,Debit Card,Mumbai,June,Non-Essential
+TXN0241,2025-01-30,U174,Bills,Electricity,3120,UPI,Chennai,January,Essential
+TXN0242,2025-09-17,U219,Entertainment,Streaming,3249,UPI,Mumbai,September,Non-Essential
+TXN0243,2025-11-30,U183,Education,Stationery,1642,Cash,Delhi,November,Essential
+TXN0244,2025-08-19,U188,Travel,Fuel,947,UPI,Delhi,August,Essential
+TXN0245,2025-01-21,U282,Healthcare,Medicine,2129,Cash,Mumbai,January,Essential
+TXN0246,2025-11-09,U194,Entertainment,Streaming,1400,Debit Card,Hyderabad,November,Non-Essential
+TXN0247,2025-06-23,U114,Bills,Water,4997,Debit Card,Chennai,June,Essential
+TXN0248,2025-10-13,U173,Shopping,Clothing,3266,Debit Card,Delhi,October,Non-Essential
+TXN0249,2025-06-20,U250,Education,Books,767,Credit Card,Hyderabad,June,Essential
+TXN0250,2025-12-24,U134,Shopping,Accessories,3310,UPI,Hyderabad,December,Non-Essential
+TXN0251,2025-11-26,U133,Entertainment,Games,2790,UPI,Mumbai,November,Non-Essential
+TXN0252,2025-01-10,U180,Entertainment,Games,3070,Credit Card,Bangalore,January,Non-Essential
+TXN0253,2025-04-09,U136,Shopping,Electronics,1955,Credit Card,Chennai,April,Non-Essential
+TXN0254,2025-09-17,U290,Shopping,Clothing,4521,UPI,Hyderabad,September,Non-Essential
+TXN0255,2025-03-09,U197,Education,Stationery,4992,Credit Card,Bangalore,March,Essential
+TXN0256,2025-11-16,U285,Travel,Bus,1456,Cash,Chennai,November,Essential
+TXN0257,2025-12-13,U214,Bills,Water,2045,Debit Card,Mumbai,December,Essential
+TXN0258,2025-05-03,U221,Travel,Bus,2635,Credit Card,Hyderabad,May,Essential
+TXN0259,2025-08-14,U297,Healthcare,Insurance,3882,Debit Card,Mumbai,August,Essential
+TXN0260,2025-08-03,U152,Entertainment,Streaming,1427,Credit Card,Hyderabad,August,Non-Essential
+TXN0261,2025-09-04,U242,Food,Cafe,3140,UPI,Delhi,September,Non-Essential
+TXN0262,2025-05-26,U296,Education,Books,787,Credit Card,Hyderabad,May,Essential
+TXN0263,2025-03-17,U124,Bills,Internet,3683,Credit Card,Mumbai,March,Essential
+TXN0264,2025-08-01,U202,Shopping,Clothing,536,Debit Card,Bangalore,August,Non-Essential
+TXN0265,2025-07-11,U108,Bills,Electricity,1939,Debit Card,Chennai,July,Essential
+TXN0266,2025-11-29,U138,Education,Stationery,2846,Credit Card,Chennai,November,Essential
+TXN0267,2025-12-23,U295,Shopping,Electronics,1236,Cash,Mumbai,December,Non-Essential
+TXN0268,2025-02-10,U166,Entertainment,Movies,255,Credit Card,Bangalore,February,Non-Essential
+TXN0269,2025-11-08,U209,Entertainment,Streaming,4423,UPI,Hyderabad,November,Non-Essential
+TXN0270,2025-03-04,U162,Travel,Taxi,491,Cash,Delhi,March,Essential
+TXN0271,2025-02-26,U253,Bills,Electricity,4194,UPI,Delhi,February,Essential
+TXN0272,2025-03-15,U210,Entertainment,Movies,2486,UPI,Delhi,March,Non-Essential
+TXN0273,2025-10-20,U148,Shopping,Clothing,3512,UPI,Delhi,October,Non-Essential
+TXN0274,2025-09-27,U230,Shopping,Clothing,4557,UPI,Mumbai,September,Non-Essential
+TXN0275,2025-01-23,U196,Education,Course,3269,Debit Card,Chennai,January,Essential
+TXN0276,2025-06-26,U288,Shopping,Clothing,2075,UPI,Delhi,June,Non-Essential
+TXN0277,2025-03-10,U191,Healthcare,Doctor,463,Debit Card,Bangalore,March,Essential
+TXN0278,2025-08-26,U262,Education,Stationery,4020,Credit Card,Bangalore,August,Essential
+TXN0279,2025-08-23,U176,Food,Cafe,402,Credit Card,Chennai,August,Non-Essential
+TXN0280,2025-01-22,U180,Education,Books,2685,Cash,Delhi,January,Essential
+TXN0281,2025-01-19,U174,Bills,Water,1665,Debit Card,Chennai,January,Essential
+TXN0282,2025-06-19,U132,Education,Stationery,2338,Debit Card,Mumbai,June,Essential
+TXN0283,2025-08-14,U187,Bills,Internet,3267,Credit Card,Mumbai,August,Essential
+TXN0284,2025-07-08,U169,Healthcare,Doctor,4353,UPI,Mumbai,July,Essential
+TXN0285,2025-11-05,U240,Food,Groceries,1578,Debit Card,Hyderabad,November,Non-Essential
+TXN0286,2025-06-17,U179,Food,Restaurant,2521,Cash,Delhi,June,Non-Essential
+TXN0287,2025-03-27,U190,Healthcare,Doctor,3736,Cash,Chennai,March,Essential
+TXN0288,2025-11-11,U171,Healthcare,Doctor,3663,UPI,Chennai,November,Essential
+TXN0289,2025-07-27,U232,Healthcare,Insurance,3076,Credit Card,Chennai,July,Essential
+TXN0290,2025-12-14,U109,Travel,Bus,3689,Credit Card,Chennai,December,Essential
+TXN0291,2025-07-07,U199,Travel,Bus,3066,UPI,Delhi,July,Essential
+TXN0292,2025-08-19,U196,Travel,Bus,3138,Cash,Chennai,August,Essential
+TXN0293,2025-09-29,U202,Entertainment,Movies,3106,Debit Card,Hyderabad,September,Non-Essential
+TXN0294,2025-01-14,U228,Travel,Fuel,1624,Cash,Delhi,January,Essential
+TXN0295,2025-05-14,U155,Food,Groceries,3755,Debit Card,Mumbai,May,Non-Essential
+TXN0296,2025-03-11,U216,Travel,Fuel,706,Credit Card,Mumbai,March,Essential
+TXN0297,2025-06-13,U282,Food,Cafe,2946,UPI,Delhi,June,Non-Essential
+TXN0298,2025-06-03,U283,Entertainment,Games,1390,Credit Card,Hyderabad,June,Non-Essential
+TXN0299,2025-03-04,U136,Entertainment,Movies,1746,Credit Card,Mumbai,March,Non-Essential
+TXN0300,2025-10-11,U195,Food,Groceries,4788,Cash,Delhi,October,Non-Essential
+TXN0301,2025-02-14,U180,Travel,Bus,638,Cash,Mumbai,February,Essential
+TXN0302,2025-07-29,U119,Entertainment,Games,4809,Credit Card,Hyderabad,July,Non-Essential
+TXN0303,2025-08-19,U275,Healthcare,Medicine,3916,Debit Card,Bangalore,August,Essential
+TXN0304,2025-11-24,U147,Education,Stationery,4915,Credit Card,Mumbai,November,Essential
+TXN0305,2025-03-05,U140,Entertainment,Movies,4344,Debit Card,Bangalore,March,Non-Essential
+TXN0306,2025-12-30,U189,Travel,Taxi,1947,Debit Card,Chennai,December,Essential
+TXN0307,2025-11-22,U171,Shopping,Clothing,4612,Credit Card,Hyderabad,November,Non-Essential
+TXN0308,2025-02-17,U265,Entertainment,Streaming,4217,Credit Card,Delhi,February,Non-Essential
+TXN0309,2025-03-29,U245,Entertainment,Movies,2865,UPI,Chennai,March,Non-Essential
+TXN0310,2025-11-25,U168,Food,Restaurant,4824,Credit Card,Delhi,November,Non-Essential
+TXN0311,2025-11-24,U228,Bills,Internet,348,Debit Card,Hyderabad,November,Essential
+TXN0312,2025-12-17,U177,Bills,Electricity,3426,Cash,Chennai,December,Essential
+TXN0313,2025-03-22,U207,Healthcare,Medicine,3701,Cash,Mumbai,March,Essential
+TXN0314,2025-11-07,U181,Travel,Taxi,1276,Debit Card,Hyderabad,November,Essential
+TXN0315,2025-07-09,U244,Bills,Electricity,4318,UPI,Hyderabad,July,Essential
+TXN0316,2025-03-04,U216,Travel,Taxi,2291,Credit Card,Bangalore,March,Essential
+TXN0317,2025-05-29,U258,Food,Restaurant,3246,Cash,Bangalore,May,Non-Essential
+TXN0318,2025-06-17,U285,Education,Books,4832,Debit Card,Bangalore,June,Essential
+TXN0319,2025-09-13,U220,Education,Books,4316,Cash,Hyderabad,September,Essential
+TXN0320,2025-02-16,U230,Bills,Electricity,3321,Cash,Bangalore,February,Essential
+TXN0321,2025-06-30,U113,Travel,Bus,498,Debit Card,Mumbai,June,Essential
+TXN0322,2025-12-11,U174,Entertainment,Streaming,3955,UPI,Chennai,December,Non-Essential
+TXN0323,2025-05-16,U296,Bills,Electricity,3096,Cash,Hyderabad,May,Essential
+TXN0324,2025-01-27,U244,Food,Groceries,4771,Credit Card,Hyderabad,January,Non-Essential
+TXN0325,2025-02-07,U230,Entertainment,Games,3264,Cash,Delhi,February,Non-Essential
+TXN0326,2025-12-15,U133,Shopping,Accessories,1073,UPI,Mumbai,December,Non-Essential
+TXN0327,2025-10-13,U294,Shopping,Electronics,3095,Credit Card,Bangalore,October,Non-Essential
+TXN0328,2025-07-25,U111,Entertainment,Streaming,4196,UPI,Chennai,July,Non-Essential
+TXN0329,2025-06-20,U233,Travel,Bus,3980,Cash,Bangalore,June,Essential
+TXN0330,2025-03-13,U257,Entertainment,Streaming,2786,Debit Card,Bangalore,March,Non-Essential
+TXN0331,2025-06-03,U187,Bills,Internet,4963,Cash,Delhi,June,Essential
+TXN0332,2025-01-09,U185,Shopping,Electronics,3117,UPI,Mumbai,January,Non-Essential
+TXN0333,2025-12-19,U253,Entertainment,Games,318,Cash,Hyderabad,December,Non-Essential
+TXN0334,2025-10-23,U285,Healthcare,Insurance,1964,UPI,Delhi,October,Essential
+TXN0335,2025-09-26,U138,Bills,Electricity,3214,Credit Card,Chennai,September,Essential
+TXN0336,2025-02-26,U105,Entertainment,Streaming,1662,Cash,Hyderabad,February,Non-Essential
+TXN0337,2025-07-31,U206,Bills,Electricity,1770,Cash,Chennai,July,Essential
+TXN0338,2025-09-23,U244,Healthcare,Medicine,1798,Debit Card,Mumbai,September,Essential
+TXN0339,2025-06-10,U218,Entertainment,Games,1518,Debit Card,Delhi,June,Non-Essential
+TXN0340,2025-12-15,U257,Shopping,Accessories,2265,Cash,Bangalore,December,Non-Essential
+TXN0341,2025-10-13,U158,Travel,Taxi,2545,Debit Card,Hyderabad,October,Essential
+TXN0342,2025-12-20,U182,Healthcare,Medicine,4105,Cash,Hyderabad,December,Essential
+TXN0343,2025-05-21,U132,Entertainment,Streaming,2457,Cash,Mumbai,May,Non-Essential
+TXN0344,2025-03-16,U111,Education,Course,2479,Debit Card,Chennai,March,Essential
+TXN0345,2025-12-02,U292,Shopping,Electronics,2200,Cash,Bangalore,December,Non-Essential
+TXN0346,2025-05-19,U279,Travel,Bus,4704,Debit Card,Bangalore,May,Essential
+TXN0347,2025-10-28,U163,Food,Cafe,2060,UPI,Delhi,October,Non-Essential
+TXN0348,2025-04-30,U126,Travel,Bus,530,Cash,Hyderabad,April,Essential
+TXN0349,2025-02-21,U102,Healthcare,Doctor,1226,Credit Card,Mumbai,February,Essential
+TXN0350,2025-09-02,U294,Healthcare,Doctor,1733,Debit Card,Hyderabad,September,Essential
+TXN0351,2025-01-31,U267,Shopping,Accessories,832,Credit Card,Delhi,January,Non-Essential
+TXN0352,2025-01-20,U207,Healthcare,Insurance,1534,Credit Card,Chennai,January,Essential
+TXN0353,2025-09-11,U292,Education,Course,1626,Debit Card,Chennai,September,Essential
+TXN0354,2025-10-18,U186,Food,Groceries,979,Debit Card,Mumbai,October,Non-Essential
+TXN0355,2025-09-26,U135,Healthcare,Insurance,4146,Cash,Hyderabad,September,Essential
+TXN0356,2025-06-19,U288,Travel,Fuel,1431,Cash,Hyderabad,June,Essential
+TXN0357,2025-01-08,U176,Healthcare,Medicine,2861,Credit Card,Bangalore,January,Essential
+TXN0358,2025-07-27,U232,Entertainment,Streaming,3603,Debit Card,Chennai,July,Non-Essential
+TXN0359,2025-02-18,U136,Bills,Internet,1613,Cash,Hyderabad,February,Essential
+TXN0360,2025-05-14,U161,Travel,Fuel,3242,Cash,Hyderabad,May,Essential
+TXN0361,2025-10-26,U103,Shopping,Electronics,4793,Debit Card,Hyderabad,October,Non-Essential
+TXN0362,2025-02-01,U220,Healthcare,Medicine,1068,Debit Card,Bangalore,February,Essential
+TXN0363,2025-09-15,U277,Bills,Internet,2647,UPI,Hyderabad,September,Essential
+TXN0364,2025-04-24,U135,Shopping,Accessories,1895,Cash,Bangalore,April,Non-Essential
+TXN0365,2025-11-07,U207,Bills,Internet,3160,Cash,Delhi,November,Essential
+TXN0366,2025-04-22,U275,Education,Stationery,2127,UPI,Delhi,April,Essential
+TXN0367,2025-12-27,U120,Bills,Internet,3063,UPI,Chennai,December,Essential
+TXN0368,2025-09-16,U247,Education,Stationery,1756,Credit Card,Bangalore,September,Essential
+TXN0369,2025-08-15,U275,Shopping,Accessories,1052,Credit Card,Delhi,August,Non-Essential
+TXN0370,2025-09-19,U115,Bills,Electricity,3749,Cash,Bangalore,September,Essential
+TXN0371,2025-08-22,U115,Entertainment,Games,4719,Cash,Hyderabad,August,Non-Essential
+TXN0372,2025-07-22,U101,Healthcare,Medicine,2184,Credit Card,Delhi,July,Essential
+TXN0373,2025-08-05,U280,Food,Restaurant,2922,UPI,Delhi,August,Non-Essential
+TXN0374,2025-08-30,U174,Food,Restaurant,359,Cash,Bangalore,August,Non-Essential
+TXN0375,2025-11-25,U196,Education,Books,3543,Cash,Mumbai,November,Essential
+TXN0376,2025-07-12,U275,Education,Course,757,Credit Card,Hyderabad,July,Essential
+TXN0377,2025-10-03,U236,Food,Restaurant,3319,Credit Card,Bangalore,October,Non-Essential
+TXN0378,2025-01-12,U219,Education,Books,2544,Cash,Delhi,January,Essential
+TXN0379,2025-05-07,U189,Bills,Electricity,3873,Credit Card,Hyderabad,May,Essential
+TXN0380,2025-02-27,U270,Travel,Bus,363,Cash,Delhi,February,Essential
+TXN0381,2025-05-04,U118,Education,Books,1788,UPI,Delhi,May,Essential
+TXN0382,2025-11-03,U163,Food,Groceries,498,UPI,Mumbai,November,Non-Essential
+TXN0383,2025-10-04,U294,Bills,Electricity,1879,UPI,Bangalore,October,Essential
+TXN0384,2025-04-30,U182,Entertainment,Games,4819,Debit Card,Bangalore,April,Non-Essential
+TXN0385,2025-12-05,U157,Shopping,Clothing,4370,Cash,Hyderabad,December,Non-Essential
+TXN0386,2025-10-13,U289,Shopping,Clothing,4946,Credit Card,Mumbai,October,Non-Essential
+TXN0387,2025-01-25,U265,Entertainment,Games,2921,Cash,Delhi,January,Non-Essential
+TXN0388,2025-08-02,U139,Shopping,Accessories,3444,Debit Card,Mumbai,August,Non-Essential
+TXN0389,2025-08-31,U158,Travel,Bus,2074,Debit Card,Bangalore,August,Essential
+TXN0390,2025-01-30,U206,Education,Course,4707,Cash,Delhi,January,Essential
+TXN0391,2025-07-18,U166,Entertainment,Movies,2089,Credit Card,Hyderabad,July,Non-Essential
+TXN0392,2025-08-19,U124,Healthcare,Medicine,3139,Credit Card,Chennai,August,Essential
+TXN0393,2025-12-11,U119,Shopping,Electronics,423,Credit Card,Delhi,December,Non-Essential
+TXN0394,2025-10-14,U223,Healthcare,Insurance,1877,Credit Card,Hyderabad,October,Essential
+TXN0395,2025-04-19,U290,Shopping,Clothing,1656,UPI,Mumbai,April,Non-Essential
+TXN0396,2025-11-06,U202,Travel,Bus,1775,Credit Card,Delhi,November,Essential
+TXN0397,2025-07-14,U237,Shopping,Electronics,3919,Debit Card,Hyderabad,July,Non-Essential
+TXN0398,2025-09-20,U220,Shopping,Electronics,4173,UPI,Mumbai,September,Non-Essential
+TXN0399,2025-04-15,U181,Education,Course,3136,Cash,Chennai,April,Essential
+TXN0400,2025-03-16,U167,Entertainment,Movies,232,Cash,Hyderabad,March,Non-Essential
+TXN0401,2025-06-18,U198,Travel,Fuel,1984,Credit Card,Mumbai,June,Essential
+TXN0402,2025-12-17,U166,Entertainment,Streaming,2865,Cash,Mumbai,December,Non-Essential
+TXN0403,2025-06-30,U136,Bills,Electricity,1486,Cash,Bangalore,June,Essential
+TXN0404,2025-01-31,U109,Entertainment,Streaming,4392,UPI,Chennai,January,Non-Essential
+TXN0405,2025-07-31,U262,Education,Books,1226,Credit Card,Chennai,July,Essential
+TXN0406,2025-01-05,U230,Healthcare,Medicine,1891,Cash,Hyderabad,January,Essential
+TXN0407,2025-11-23,U269,Food,Cafe,4058,Cash,Chennai,November,Non-Essential
+TXN0408,2025-10-10,U104,Food,Cafe,3469,UPI,Delhi,October,Non-Essential
+TXN0409,2025-10-02,U105,Healthcare,Doctor,2448,Cash,Bangalore,October,Essential
+TXN0410,2025-09-26,U162,Food,Restaurant,1319,Credit Card,Delhi,September,Non-Essential
+TXN0411,2025-07-01,U202,Entertainment,Games,2289,UPI,Hyderabad,July,Non-Essential
+TXN0412,2025-10-17,U279,Bills,Water,2092,Credit Card,Hyderabad,October,Essential
+TXN0413,2025-12-01,U124,Healthcare,Medicine,359,Cash,Mumbai,December,Essential
+TXN0414,2025-09-01,U264,Bills,Internet,559,UPI,Bangalore,September,Essential
+TXN0415,2025-08-11,U245,Food,Groceries,2813,UPI,Delhi,August,Non-Essential
+TXN0416,2025-04-19,U222,Food,Restaurant,4743,Debit Card,Chennai,April,Non-Essential
+TXN0417,2025-05-24,U245,Food,Cafe,4548,UPI,Bangalore,May,Non-Essential
+TXN0418,2025-01-09,U251,Education,Course,1797,Credit Card,Mumbai,January,Essential
+TXN0419,2025-03-25,U162,Food,Groceries,4719,Cash,Delhi,March,Non-Essential
+TXN0420,2025-03-13,U229,Shopping,Electronics,742,Debit Card,Chennai,March,Non-Essential
+TXN0421,2025-04-29,U188,Food,Groceries,722,Cash,Hyderabad,April,Non-Essential
+TXN0422,2025-05-20,U226,Food,Cafe,3790,Credit Card,Hyderabad,May,Non-Essential
+TXN0423,2025-08-10,U275,Entertainment,Games,1621,Cash,Chennai,August,Non-Essential
+TXN0424,2025-06-01,U283,Education,Stationery,2118,UPI,Chennai,June,Essential
+TXN0425,2025-07-14,U290,Shopping,Clothing,1363,Cash,Hyderabad,July,Non-Essential
+TXN0426,2025-02-16,U179,Shopping,Clothing,142,Cash,Hyderabad,February,Non-Essential
+TXN0427,2025-02-22,U123,Education,Course,1185,Credit Card,Mumbai,February,Essential
+TXN0428,2025-10-12,U205,Bills,Internet,4297,UPI,Chennai,October,Essential
+TXN0429,2025-10-11,U253,Food,Groceries,862,Debit Card,Mumbai,October,Non-Essential
+TXN0430,2025-07-31,U300,Food,Groceries,3276,UPI,Delhi,July,Non-Essential
+TXN0431,2025-09-24,U276,Travel,Bus,1489,Cash,Bangalore,September,Essential
+TXN0432,2025-06-04,U227,Travel,Taxi,2298,Credit Card,Chennai,June,Essential
+TXN0433,2025-05-22,U177,Travel,Taxi,3549,Cash,Chennai,May,Essential
+TXN0434,2025-05-07,U253,Shopping,Electronics,4161,Credit Card,Mumbai,May,Non-Essential
+TXN0435,2025-06-05,U202,Food,Restaurant,155,Debit Card,Delhi,June,Non-Essential
+TXN0436,2025-08-14,U211,Bills,Water,2842,Credit Card,Hyderabad,August,Essential
+TXN0437,2025-12-22,U223,Shopping,Accessories,1745,Debit Card,Bangalore,December,Non-Essential
+TXN0438,2025-05-30,U248,Bills,Water,4122,Credit Card,Hyderabad,May,Essential
+TXN0439,2025-07-21,U130,Bills,Water,3090,Credit Card,Delhi,July,Essential
+TXN0440,2025-12-16,U107,Entertainment,Movies,4606,Cash,Bangalore,December,Non-Essential
+TXN0441,2025-12-21,U205,Bills,Water,666,Cash,Bangalore,December,Essential
+TXN0442,2025-05-04,U269,Healthcare,Doctor,2169,Credit Card,Mumbai,May,Essential
+TXN0443,2025-02-07,U254,Education,Course,3778,Cash,Delhi,February,Essential
+TXN0444,2025-09-17,U240,Bills,Internet,3526,UPI,Hyderabad,September,Essential
+TXN0445,2025-11-01,U128,Healthcare,Insurance,796,Credit Card,Hyderabad,November,Essential
+TXN0446,2025-11-10,U245,Travel,Bus,462,Cash,Hyderabad,November,Essential
+TXN0447,2025-02-24,U126,Education,Course,186,Debit Card,Bangalore,February,Essential
+TXN0448,2025-09-23,U249,Entertainment,Streaming,4671,Credit Card,Mumbai,September,Non-Essential
+TXN0449,2025-08-26,U277,Shopping,Electronics,4921,Credit Card,Hyderabad,August,Non-Essential
+TXN0450,2025-02-23,U207,Food,Groceries,2520,UPI,Chennai,February,Non-Essential
+TXN0451,2025-03-14,U180,Education,Stationery,2953,Debit Card,Mumbai,March,Essential
+TXN0452,2025-09-24,U190,Education,Books,4056,Cash,Chennai,September,Essential
+TXN0453,2025-12-23,U182,Bills,Internet,3806,UPI,Hyderabad,December,Essential
+TXN0454,2025-02-28,U188,Food,Cafe,285,UPI,Bangalore,February,Non-Essential
+TXN0455,2025-09-22,U242,Healthcare,Medicine,1529,Credit Card,Hyderabad,September,Essential
+TXN0456,2025-08-25,U204,Entertainment,Games,1999,Credit Card,Bangalore,August,Non-Essential
+TXN0457,2025-08-10,U108,Healthcare,Insurance,3340,Credit Card,Mumbai,August,Essential
+TXN0458,2025-07-19,U281,Entertainment,Games,136,Credit Card,Bangalore,July,Non-Essential
+TXN0459,2025-02-02,U127,Shopping,Accessories,4829,Credit Card,Hyderabad,February,Non-Essential
+TXN0460,2025-08-23,U168,Shopping,Clothing,1033,Cash,Delhi,August,Non-Essential
+TXN0461,2025-11-02,U257,Healthcare,Doctor,3283,Cash,Delhi,November,Essential
+TXN0462,2025-06-30,U259,Food,Groceries,3850,Credit Card,Hyderabad,June,Non-Essential
+TXN0463,2025-02-13,U181,Entertainment,Streaming,1197,UPI,Bangalore,February,Non-Essential
+TXN0464,2025-04-04,U278,Shopping,Clothing,3158,Credit Card,Delhi,April,Non-Essential
+TXN0465,2025-11-02,U248,Bills,Water,1229,Cash,Mumbai,November,Essential
+TXN0466,2025-11-22,U278,Travel,Taxi,4502,Credit Card,Delhi,November,Essential
+TXN0467,2025-05-28,U148,Travel,Taxi,1249,Debit Card,Mumbai,May,Essential
+TXN0468,2025-07-03,U225,Entertainment,Movies,178,Credit Card,Bangalore,July,Non-Essential
+TXN0469,2025-10-15,U268,Education,Course,4240,Cash,Mumbai,October,Essential
+TXN0470,2025-08-01,U226,Healthcare,Doctor,3736,Credit Card,Chennai,August,Essential
+TXN0471,2025-04-23,U109,Entertainment,Movies,2492,Debit Card,Bangalore,April,Non-Essential
+TXN0472,2025-03-28,U245,Entertainment,Games,3846,Cash,Delhi,March,Non-Essential
+TXN0473,2025-10-21,U169,Entertainment,Movies,1035,Debit Card,Delhi,October,Non-Essential
+TXN0474,2025-08-14,U156,Education,Books,4575,Cash,Chennai,August,Essential
+TXN0475,2025-05-07,U109,Healthcare,Insurance,2538,Cash,Hyderabad,May,Essential
+TXN0476,2025-08-13,U299,Shopping,Clothing,1061,Credit Card,Bangalore,August,Non-Essential
+TXN0477,2025-10-29,U282,Education,Stationery,2972,Cash,Bangalore,October,Essential
+TXN0478,2025-04-16,U116,Entertainment,Movies,1795,Debit Card,Delhi,April,Non-Essential
+TXN0479,2025-10-03,U183,Shopping,Accessories,1479,Debit Card,Hyderabad,October,Non-Essential
+TXN0480,2025-09-21,U135,Entertainment,Games,880,Cash,Chennai,September,Non-Essential
+TXN0481,2025-03-06,U164,Shopping,Accessories,1187,Credit Card,Hyderabad,March,Non-Essential
+TXN0482,2025-12-13,U226,Education,Books,3317,Credit Card,Delhi,December,Essential
+TXN0483,2025-11-18,U197,Healthcare,Doctor,3493,Cash,Chennai,November,Essential
+TXN0484,2025-07-26,U292,Healthcare,Medicine,4323,Debit Card,Hyderabad,July,Essential
+TXN0485,2025-06-17,U101,Bills,Water,4867,UPI,Mumbai,June,Essential
+TXN0486,2025-12-24,U117,Healthcare,Insurance,3034,Cash,Bangalore,December,Essential
+TXN0487,2025-09-11,U183,Bills,Electricity,2299,Debit Card,Hyderabad,September,Essential
+TXN0488,2025-03-08,U225,Entertainment,Streaming,4737,Debit Card,Chennai,March,Non-Essential
+TXN0489,2025-11-17,U105,Food,Restaurant,3864,UPI,Bangalore,November,Non-Essential
+TXN0490,2025-01-01,U152,Bills,Water,3604,Credit Card,Hyderabad,January,Essential
+TXN0491,2025-02-17,U165,Travel,Taxi,3052,UPI,Hyderabad,February,Essential
+TXN0492,2025-03-26,U202,Healthcare,Insurance,524,Debit Card,Bangalore,March,Essential
+TXN0493,2025-02-16,U101,Bills,Internet,879,Credit Card,Mumbai,February,Essential
+TXN0494,2025-10-31,U233,Food,Restaurant,1952,Cash,Chennai,October,Non-Essential
+TXN0495,2025-06-25,U209,Food,Cafe,1087,Credit Card,Mumbai,June,Non-Essential
+TXN0496,2025-07-16,U288,Food,Restaurant,831,UPI,Chennai,July,Non-Essential
+TXN0497,2025-06-03,U198,Shopping,Electronics,1223,Credit Card,Bangalore,June,Non-Essential
+TXN0498,2025-10-16,U257,Food,Cafe,169,Credit Card,Mumbai,October,Non-Essential
+TXN0499,2025-04-20,U206,Shopping,Accessories,1340,Cash,Bangalore,April,Non-Essential
+TXN0500,2025-03-13,U251,Food,Restaurant,1108,Cash,Hyderabad,March,Non-Essential
+TXN0501,2025-03-13,U171,Bills,Water,2129,UPI,Bangalore,March,Essential
+TXN0502,2025-11-04,U300,Entertainment,Streaming,2434,UPI,Hyderabad,November,Non-Essential
+TXN0503,2025-11-07,U149,Travel,Bus,4274,Cash,Hyderabad,November,Essential
+TXN0504,2025-05-03,U199,Healthcare,Medicine,4154,UPI,Bangalore,May,Essential
+TXN0505,2025-11-01,U236,Bills,Internet,681,UPI,Hyderabad,November,Essential
+TXN0506,2025-07-18,U208,Shopping,Clothing,4756,Debit Card,Delhi,July,Non-Essential
+TXN0507,2025-08-30,U105,Healthcare,Medicine,697,UPI,Chennai,August,Essential
+TXN0508,2025-01-21,U202,Shopping,Clothing,595,Debit Card,Delhi,January,Non-Essential
+TXN0509,2025-08-05,U122,Education,Course,3395,Credit Card,Hyderabad,August,Essential
+TXN0510,2025-02-10,U153,Food,Groceries,4288,Credit Card,Delhi,February,Non-Essential
+TXN0511,2025-10-28,U180,Shopping,Electronics,641,Cash,Bangalore,October,Non-Essential
+TXN0512,2025-02-14,U130,Food,Restaurant,3659,Cash,Delhi,February,Non-Essential
+TXN0513,2025-06-08,U131,Entertainment,Movies,1538,UPI,Bangalore,June,Non-Essential
+TXN0514,2025-03-25,U189,Healthcare,Medicine,4166,Debit Card,Bangalore,March,Essential
+TXN0515,2025-05-18,U298,Shopping,Clothing,1067,UPI,Hyderabad,May,Non-Essential
+TXN0516,2025-05-20,U117,Education,Course,4391,Debit Card,Delhi,May,Essential
+TXN0517,2025-09-12,U231,Healthcare,Medicine,3828,Debit Card,Chennai,September,Essential
+TXN0518,2025-03-27,U141,Bills,Internet,3112,Debit Card,Chennai,March,Essential
+TXN0519,2025-03-01,U290,Entertainment,Streaming,1971,UPI,Chennai,March,Non-Essential
+TXN0520,2025-05-06,U221,Education,Books,476,Debit Card,Mumbai,May,Essential
+TXN0521,2025-01-19,U283,Travel,Fuel,4629,Cash,Bangalore,January,Essential
+TXN0522,2025-08-02,U170,Shopping,Clothing,2720,UPI,Delhi,August,Non-Essential
+TXN0523,2025-09-15,U146,Shopping,Clothing,531,Credit Card,Delhi,September,Non-Essential
+TXN0524,2025-02-05,U173,Food,Groceries,3910,Debit Card,Hyderabad,February,Non-Essential
+TXN0525,2025-08-22,U195,Food,Cafe,165,Credit Card,Hyderabad,August,Non-Essential
+TXN0526,2025-11-15,U219,Entertainment,Games,2087,Debit Card,Delhi,November,Non-Essential
+TXN0527,2025-10-07,U139,Bills,Electricity,2108,UPI,Mumbai,October,Essential
+TXN0528,2025-10-05,U263,Food,Restaurant,2937,UPI,Hyderabad,October,Non-Essential
+TXN0529,2025-07-12,U127,Food,Cafe,2619,Credit Card,Delhi,July,Non-Essential
+TXN0530,2025-09-09,U137,Travel,Taxi,590,Debit Card,Chennai,September,Essential
+TXN0531,2025-09-24,U280,Food,Restaurant,3483,Debit Card,Mumbai,September,Non-Essential
+TXN0532,2025-10-25,U230,Healthcare,Medicine,882,Credit Card,Mumbai,October,Essential
+TXN0533,2025-10-18,U212,Food,Cafe,610,Credit Card,Bangalore,October,Non-Essential
+TXN0534,2025-06-11,U280,Shopping,Electronics,3319,Debit Card,Hyderabad,June,Non-Essential
+TXN0535,2025-04-30,U152,Bills,Water,711,Credit Card,Delhi,April,Essential
+TXN0536,2025-02-24,U216,Food,Restaurant,1446,Cash,Hyderabad,February,Non-Essential
+TXN0537,2025-10-02,U298,Bills,Electricity,3035,Credit Card,Mumbai,October,Essential
+TXN0538,2025-05-16,U124,Shopping,Electronics,1082,Credit Card,Hyderabad,May,Non-Essential
+TXN0539,2025-12-23,U156,Education,Stationery,430,Debit Card,Bangalore,December,Essential
+TXN0540,2025-05-08,U202,Food,Cafe,3014,UPI,Hyderabad,May,Non-Essential
+TXN0541,2025-01-16,U216,Shopping,Clothing,3412,Credit Card,Chennai,January,Non-Essential
+TXN0542,2025-03-13,U104,Bills,Electricity,1094,UPI,Bangalore,March,Essential
+TXN0543,2025-07-25,U276,Travel,Fuel,3149,UPI,Delhi,July,Essential
+TXN0544,2025-02-08,U117,Entertainment,Games,278,Credit Card,Mumbai,February,Non-Essential
+TXN0545,2025-02-17,U132,Education,Books,2816,UPI,Mumbai,February,Essential
+TXN0546,2025-10-21,U286,Food,Restaurant,3648,Cash,Mumbai,October,Non-Essential
+TXN0547,2025-12-16,U145,Food,Groceries,3595,Debit Card,Bangalore,December,Non-Essential
+TXN0548,2025-05-24,U139,Travel,Taxi,3753,UPI,Delhi,May,Essential
+TXN0549,2025-05-06,U228,Entertainment,Streaming,2517,Cash,Delhi,May,Non-Essential
+TXN0550,2025-02-14,U199,Bills,Electricity,2391,Credit Card,Mumbai,February,Essential
+TXN0551,2025-09-27,U262,Travel,Bus,2141,UPI,Mumbai,September,Essential
+TXN0552,2025-07-03,U240,Education,Stationery,4029,Cash,Hyderabad,July,Essential
+TXN0553,2025-06-14,U170,Entertainment,Streaming,3281,Credit Card,Chennai,June,Non-Essential
+TXN0554,2025-04-23,U300,Shopping,Accessories,340,Debit Card,Chennai,April,Non-Essential
+TXN0555,2025-09-29,U297,Education,Course,3028,Credit Card,Bangalore,September,Essential
+TXN0556,2025-12-03,U169,Food,Restaurant,2075,UPI,Bangalore,December,Non-Essential
+TXN0557,2025-07-01,U146,Entertainment,Games,1523,Credit Card,Delhi,July,Non-Essential
+TXN0558,2025-12-24,U252,Shopping,Accessories,3039,UPI,Hyderabad,December,Non-Essential
+TXN0559,2025-03-14,U149,Entertainment,Streaming,4712,Cash,Delhi,March,Non-Essential
+TXN0560,2025-09-09,U124,Shopping,Clothing,410,UPI,Bangalore,September,Non-Essential
+TXN0561,2025-01-11,U223,Entertainment,Movies,4412,UPI,Hyderabad,January,Non-Essential
+TXN0562,2025-03-08,U284,Entertainment,Movies,2891,Credit Card,Hyderabad,March,Non-Essential
+TXN0563,2025-03-17,U281,Food,Restaurant,4905,Credit Card,Chennai,March,Non-Essential
+TXN0564,2025-07-06,U196,Education,Stationery,694,Cash,Delhi,July,Essential
+TXN0565,2025-06-04,U135,Food,Groceries,2742,Credit Card,Mumbai,June,Non-Essential
+TXN0566,2025-09-07,U145,Education,Stationery,2699,Debit Card,Bangalore,September,Essential
+TXN0567,2025-03-31,U179,Healthcare,Insurance,3199,Debit Card,Bangalore,March,Essential
+TXN0568,2025-01-01,U201,Travel,Bus,4792,UPI,Bangalore,January,Essential
+TXN0569,2025-11-10,U264,Entertainment,Games,1909,UPI,Mumbai,November,Non-Essential
+TXN0570,2025-02-09,U189,Travel,Taxi,2049,Debit Card,Bangalore,February,Essential
+TXN0571,2025-12-29,U215,Healthcare,Medicine,2850,UPI,Hyderabad,December,Essential
+TXN0572,2025-12-21,U190,Travel,Fuel,655,Debit Card,Chennai,December,Essential
+TXN0573,2025-01-25,U213,Healthcare,Medicine,3261,Cash,Bangalore,January,Essential
+TXN0574,2025-07-13,U240,Bills,Water,2977,Cash,Chennai,July,Essential
+TXN0575,2025-10-23,U142,Education,Course,1947,Cash,Chennai,October,Essential
+TXN0576,2025-05-31,U182,Education,Books,264,Debit Card,Chennai,May,Essential
+TXN0577,2025-03-29,U142,Food,Groceries,3175,UPI,Delhi,March,Non-Essential
+TXN0578,2025-11-01,U281,Food,Groceries,4054,UPI,Mumbai,November,Non-Essential
+TXN0579,2025-11-07,U141,Healthcare,Medicine,3656,UPI,Chennai,November,Essential
+TXN0580,2025-04-08,U279,Shopping,Clothing,3452,Debit Card,Hyderabad,April,Non-Essential
+TXN0581,2025-02-19,U201,Shopping,Clothing,506,Cash,Bangalore,February,Non-Essential
+TXN0582,2025-01-02,U123,Food,Groceries,3602,Debit Card,Delhi,January,Non-Essential
+TXN0583,2025-02-19,U153,Bills,Electricity,310,Credit Card,Hyderabad,February,Essential
+TXN0584,2025-03-01,U202,Food,Groceries,2626,Cash,Mumbai,March,Non-Essential
+TXN0585,2025-02-16,U200,Healthcare,Doctor,4557,Credit Card,Hyderabad,February,Essential
+TXN0586,2025-04-06,U112,Bills,Water,3751,Debit Card,Mumbai,April,Essential
+TXN0587,2025-04-26,U245,Bills,Water,2300,UPI,Bangalore,April,Essential
+TXN0588,2025-12-08,U122,Education,Stationery,892,Debit Card,Delhi,December,Essential
+TXN0589,2025-04-27,U116,Bills,Internet,4635,Cash,Delhi,April,Essential
+TXN0590,2025-12-18,U247,Bills,Internet,3989,Credit Card,Mumbai,December,Essential
+TXN0591,2025-07-22,U229,Shopping,Clothing,384,Credit Card,Chennai,July,Non-Essential
+TXN0592,2025-03-30,U155,Education,Course,1469,Credit Card,Bangalore,March,Essential
+TXN0593,2025-02-10,U152,Food,Groceries,3666,Credit Card,Delhi,February,Non-Essential
+TXN0594,2025-02-04,U200,Shopping,Electronics,812,Cash,Delhi,February,Non-Essential
+TXN0595,2025-09-24,U104,Shopping,Electronics,3853,Cash,Chennai,September,Non-Essential
+TXN0596,2025-03-17,U251,Bills,Electricity,4741,UPI,Chennai,March,Essential
+TXN0597,2025-05-27,U189,Entertainment,Movies,4487,Cash,Hyderabad,May,Non-Essential
+TXN0598,2025-09-06,U256,Bills,Internet,4786,Cash,Chennai,September,Essential
+TXN0599,2025-07-26,U259,Travel,Taxi,1278,Cash,Chennai,July,Essential
+TXN0600,2025-12-20,U113,Bills,Water,2046,Cash,Hyderabad,December,Essential
+TXN0601,2025-06-22,U180,Shopping,Clothing,2582,Debit Card,Mumbai,June,Non-Essential
+TXN0602,2025-12-17,U159,Education,Stationery,904,Credit Card,Hyderabad,December,Essential
+TXN0603,2025-06-14,U287,Healthcare,Doctor,2307,Cash,Delhi,June,Essential
+TXN0604,2025-04-07,U155,Healthcare,Medicine,3718,Cash,Mumbai,April,Essential
+TXN0605,2025-07-11,U232,Education,Stationery,560,Credit Card,Chennai,July,Essential
+TXN0606,2025-09-17,U135,Shopping,Accessories,3404,UPI,Bangalore,September,Non-Essential
+TXN0607,2025-01-30,U109,Travel,Fuel,2143,Cash,Chennai,January,Essential
+TXN0608,2025-04-12,U195,Shopping,Accessories,2344,Cash,Delhi,April,Non-Essential
+TXN0609,2025-03-05,U162,Bills,Internet,350,Debit Card,Mumbai,March,Essential
+TXN0610,2025-04-01,U251,Entertainment,Games,3987,Debit Card,Hyderabad,April,Non-Essential
+TXN0611,2025-12-19,U173,Travel,Taxi,840,UPI,Mumbai,December,Essential
+TXN0612,2025-10-20,U157,Food,Restaurant,1855,Credit Card,Bangalore,October,Non-Essential
+TXN0613,2025-07-29,U106,Shopping,Accessories,4304,UPI,Mumbai,July,Non-Essential
+TXN0614,2025-03-30,U158,Travel,Bus,169,Debit Card,Delhi,March,Essential
+TXN0615,2025-12-31,U209,Education,Course,2355,Cash,Hyderabad,December,Essential
+TXN0616,2025-04-22,U178,Bills,Water,3923,Cash,Delhi,April,Essential
+TXN0617,2025-09-19,U244,Food,Restaurant,3165,Debit Card,Hyderabad,September,Non-Essential
+TXN0618,2025-09-04,U187,Healthcare,Medicine,622,Debit Card,Hyderabad,September,Essential
+TXN0619,2025-05-14,U149,Education,Course,2547,Credit Card,Delhi,May,Essential
+TXN0620,2025-01-30,U270,Education,Books,3410,Debit Card,Bangalore,January,Essential
+TXN0621,2025-12-02,U176,Healthcare,Medicine,4174,Debit Card,Mumbai,December,Essential
+TXN0622,2025-01-19,U282,Bills,Water,4876,Credit Card,Hyderabad,January,Essential
+TXN0623,2025-04-24,U264,Healthcare,Insurance,4479,Cash,Hyderabad,April,Essential
+TXN0624,2025-03-29,U147,Entertainment,Games,4673,Debit Card,Chennai,March,Non-Essential
+TXN0625,2025-05-13,U296,Bills,Electricity,4679,Credit Card,Hyderabad,May,Essential
+TXN0626,2025-04-24,U158,Healthcare,Medicine,3010,Debit Card,Mumbai,April,Essential
+TXN0627,2025-07-10,U250,Education,Course,2234,Debit Card,Mumbai,July,Essential
+TXN0628,2025-08-29,U263,Education,Books,539,UPI,Mumbai,August,Essential
+TXN0629,2025-03-03,U236,Travel,Bus,3226,Debit Card,Mumbai,March,Essential
+TXN0630,2025-03-12,U188,Food,Restaurant,1740,Cash,Delhi,March,Non-Essential
+TXN0631,2025-06-11,U300,Bills,Electricity,1577,UPI,Mumbai,June,Essential
+TXN0632,2025-04-01,U263,Shopping,Accessories,2667,UPI,Chennai,April,Non-Essential
+TXN0633,2025-04-18,U248,Bills,Water,1481,Credit Card,Mumbai,April,Essential
+TXN0634,2025-03-08,U263,Education,Books,3652,Cash,Mumbai,March,Essential
+TXN0635,2025-07-16,U110,Bills,Water,138,Credit Card,Hyderabad,July,Essential
+TXN0636,2025-09-29,U105,Food,Groceries,1661,UPI,Bangalore,September,Non-Essential
+TXN0637,2025-06-26,U134,Travel,Bus,2656,UPI,Mumbai,June,Essential
+TXN0638,2025-06-06,U117,Entertainment,Streaming,1468,UPI,Hyderabad,June,Non-Essential
+TXN0639,2025-09-24,U235,Shopping,Electronics,4985,Debit Card,Mumbai,September,Non-Essential
+TXN0640,2025-06-25,U192,Healthcare,Medicine,4115,Credit Card,Bangalore,June,Essential
+TXN0641,2025-01-10,U158,Education,Course,1971,Credit Card,Bangalore,January,Essential
+TXN0642,2025-10-29,U144,Healthcare,Medicine,4233,UPI,Hyderabad,October,Essential
+TXN0643,2025-01-20,U264,Healthcare,Insurance,3173,Debit Card,Delhi,January,Essential
+TXN0644,2025-11-01,U270,Entertainment,Movies,492,UPI,Chennai,November,Non-Essential
+TXN0645,2025-03-01,U214,Food,Cafe,3514,Cash,Chennai,March,Non-Essential
+TXN0646,2025-08-31,U153,Entertainment,Games,1354,UPI,Hyderabad,August,Non-Essential
+TXN0647,2025-02-21,U170,Bills,Internet,4362,Credit Card,Mumbai,February,Essential
+TXN0648,2025-09-19,U173,Education,Books,1064,UPI,Chennai,September,Essential
+TXN0649,2025-11-08,U300,Bills,Electricity,1736,Debit Card,Delhi,November,Essential
+TXN0650,2025-12-27,U176,Travel,Taxi,3456,Credit Card,Chennai,December,Essential
+TXN0651,2025-04-17,U185,Entertainment,Games,4037,Credit Card,Chennai,April,Non-Essential
+TXN0652,2025-02-15,U247,Food,Cafe,1004,Cash,Bangalore,February,Non-Essential
+TXN0653,2025-02-08,U166,Food,Cafe,929,Credit Card,Mumbai,February,Non-Essential
+TXN0654,2025-08-26,U126,Shopping,Electronics,510,Credit Card,Chennai,August,Non-Essential
+TXN0655,2025-07-04,U210,Education,Course,2661,UPI,Chennai,July,Essential
+TXN0656,2025-01-05,U270,Education,Books,1233,Credit Card,Hyderabad,January,Essential
+TXN0657,2025-11-15,U288,Shopping,Electronics,2297,UPI,Hyderabad,November,Non-Essential
+TXN0658,2025-04-04,U203,Education,Course,1032,Cash,Mumbai,April,Essential
+TXN0659,2025-12-20,U208,Shopping,Electronics,4017,Credit Card,Chennai,December,Non-Essential
+TXN0660,2025-01-31,U127,Travel,Bus,1405,Cash,Delhi,January,Essential
+TXN0661,2025-12-14,U147,Bills,Internet,3689,Cash,Hyderabad,December,Essential
+TXN0662,2025-12-17,U224,Entertainment,Movies,1170,Cash,Chennai,December,Non-Essential
+TXN0663,2025-01-24,U167,Bills,Water,618,Debit Card,Chennai,January,Essential
+TXN0664,2025-09-26,U286,Healthcare,Insurance,4823,Credit Card,Hyderabad,September,Essential
+TXN0665,2025-12-19,U211,Entertainment,Streaming,880,Credit Card,Mumbai,December,Non-Essential
+TXN0666,2025-12-13,U139,Shopping,Accessories,3252,UPI,Chennai,December,Non-Essential
+TXN0667,2025-09-16,U227,Healthcare,Medicine,3944,Credit Card,Chennai,September,Essential
+TXN0668,2025-06-14,U185,Education,Course,2073,Debit Card,Chennai,June,Essential
+TXN0669,2025-10-09,U204,Entertainment,Movies,3201,Credit Card,Chennai,October,Non-Essential
+TXN0670,2025-10-21,U123,Bills,Water,3770,Cash,Mumbai,October,Essential
+TXN0671,2025-09-12,U127,Shopping,Clothing,245,Cash,Mumbai,September,Non-Essential
+TXN0672,2025-10-09,U124,Food,Cafe,101,Debit Card,Delhi,October,Non-Essential
+TXN0673,2025-12-02,U188,Entertainment,Movies,3837,Debit Card,Chennai,December,Non-Essential
+TXN0674,2025-08-21,U244,Education,Books,2819,Cash,Hyderabad,August,Essential
+TXN0675,2025-02-28,U295,Healthcare,Doctor,898,Credit Card,Chennai,February,Essential
+TXN0676,2025-11-21,U241,Shopping,Electronics,2491,Debit Card,Chennai,November,Non-Essential
+TXN0677,2025-09-10,U284,Food,Restaurant,1250,Cash,Chennai,September,Non-Essential
+TXN0678,2025-04-11,U131,Shopping,Accessories,1636,Cash,Bangalore,April,Non-Essential
+TXN0679,2025-06-23,U294,Bills,Electricity,982,Cash,Chennai,June,Essential
+TXN0680,2025-10-29,U298,Healthcare,Insurance,1109,Cash,Mumbai,October,Essential
+TXN0681,2025-09-16,U228,Healthcare,Insurance,1202,UPI,Delhi,September,Essential
+TXN0682,2025-10-11,U250,Healthcare,Medicine,3645,Cash,Delhi,October,Essential
+TXN0683,2025-12-21,U145,Education,Books,4839,Credit Card,Chennai,December,Essential
+TXN0684,2025-11-04,U230,Bills,Internet,2736,Cash,Mumbai,November,Essential
+TXN0685,2025-05-08,U202,Entertainment,Streaming,2341,Debit Card,Hyderabad,May,Non-Essential
+TXN0686,2025-03-12,U255,Bills,Electricity,3481,Debit Card,Delhi,March,Essential
+TXN0687,2025-12-31,U262,Education,Course,4634,Credit Card,Bangalore,December,Essential
+TXN0688,2025-05-29,U273,Travel,Bus,2928,Credit Card,Bangalore,May,Essential
+TXN0689,2025-12-22,U282,Entertainment,Streaming,2740,UPI,Hyderabad,December,Non-Essential
+TXN0690,2025-10-26,U271,Entertainment,Games,4774,Cash,Delhi,October,Non-Essential
+TXN0691,2025-01-07,U128,Shopping,Electronics,4382,UPI,Mumbai,January,Non-Essential
+TXN0692,2025-12-10,U152,Travel,Fuel,563,Debit Card,Bangalore,December,Essential
+TXN0693,2025-05-09,U116,Shopping,Accessories,1299,Debit Card,Bangalore,May,Non-Essential
+TXN0694,2025-01-17,U216,Education,Stationery,3038,UPI,Delhi,January,Essential
+TXN0695,2025-10-15,U291,Education,Stationery,1937,Cash,Bangalore,October,Essential
+TXN0696,2025-05-28,U198,Entertainment,Streaming,484,Cash,Mumbai,May,Non-Essential
+TXN0697,2025-06-10,U114,Education,Stationery,4623,UPI,Hyderabad,June,Essential
+TXN0698,2025-08-15,U263,Travel,Bus,1947,Debit Card,Delhi,August,Essential
+TXN0699,2025-11-05,U299,Entertainment,Streaming,1709,Credit Card,Hyderabad,November,Non-Essential
+TXN0700,2025-12-16,U148,Bills,Electricity,710,Credit Card,Delhi,December,Essential
+TXN0701,2025-01-21,U172,Food,Groceries,3610,Debit Card,Bangalore,January,Non-Essential
+TXN0702,2025-05-11,U185,Travel,Bus,146,Cash,Bangalore,May,Essential
+TXN0703,2025-06-15,U114,Food,Restaurant,4989,Debit Card,Mumbai,June,Non-Essential
+TXN0704,2025-10-09,U119,Education,Stationery,3033,Debit Card,Delhi,October,Essential
+TXN0705,2025-09-24,U230,Travel,Fuel,658,Credit Card,Mumbai,September,Essential
+TXN0706,2025-07-26,U190,Entertainment,Streaming,853,Credit Card,Bangalore,July,Non-Essential
+TXN0707,2025-06-19,U176,Healthcare,Doctor,3055,Credit Card,Delhi,June,Essential
+TXN0708,2025-10-15,U130,Entertainment,Games,172,Debit Card,Mumbai,October,Non-Essential
+TXN0709,2025-11-11,U111,Travel,Bus,2097,Debit Card,Mumbai,November,Essential
+TXN0710,2025-07-17,U239,Education,Books,2201,Debit Card,Chennai,July,Essential
+TXN0711,2025-09-21,U215,Entertainment,Games,4267,Cash,Chennai,September,Non-Essential
+TXN0712,2025-04-09,U232,Shopping,Accessories,2724,UPI,Chennai,April,Non-Essential
+TXN0713,2025-10-01,U261,Travel,Bus,160,UPI,Bangalore,October,Essential
+TXN0714,2025-04-20,U127,Healthcare,Insurance,3575,Credit Card,Delhi,April,Essential
+TXN0715,2025-08-11,U292,Education,Stationery,690,Credit Card,Chennai,August,Essential
+TXN0716,2025-06-19,U123,Bills,Internet,410,UPI,Chennai,June,Essential
+TXN0717,2025-10-13,U248,Travel,Taxi,677,Credit Card,Hyderabad,October,Essential
+TXN0718,2025-08-19,U211,Bills,Water,3413,Debit Card,Chennai,August,Essential
+TXN0719,2025-03-02,U102,Bills,Internet,4481,UPI,Delhi,March,Essential
+TXN0720,2025-02-07,U229,Food,Cafe,3030,UPI,Hyderabad,February,Non-Essential
+TXN0721,2025-06-04,U173,Education,Stationery,808,Cash,Mumbai,June,Essential
+TXN0722,2025-01-16,U141,Bills,Internet,3982,Credit Card,Bangalore,January,Essential
+TXN0723,2025-10-07,U263,Healthcare,Doctor,2516,Credit Card,Hyderabad,October,Essential
+TXN0724,2025-11-28,U103,Healthcare,Insurance,3156,Credit Card,Chennai,November,Essential
+TXN0725,2025-10-21,U201,Food,Restaurant,4987,UPI,Hyderabad,October,Non-Essential
+TXN0726,2025-06-26,U206,Travel,Bus,1834,Credit Card,Bangalore,June,Essential
+TXN0727,2025-11-12,U150,Travel,Fuel,2170,UPI,Bangalore,November,Essential
+TXN0728,2025-01-28,U219,Healthcare,Insurance,4596,UPI,Hyderabad,January,Essential
+TXN0729,2025-05-09,U151,Healthcare,Medicine,904,Cash,Hyderabad,May,Essential
+TXN0730,2025-12-10,U126,Shopping,Clothing,2021,Debit Card,Delhi,December,Non-Essential
+TXN0731,2025-06-12,U216,Food,Restaurant,4080,Debit Card,Delhi,June,Non-Essential
+TXN0732,2025-12-22,U140,Healthcare,Doctor,4885,Debit Card,Hyderabad,December,Essential
+TXN0733,2025-01-03,U164,Bills,Electricity,2665,Credit Card,Mumbai,January,Essential
+TXN0734,2025-03-10,U223,Shopping,Electronics,2816,Cash,Mumbai,March,Non-Essential
+TXN0735,2025-09-07,U128,Shopping,Electronics,4619,Credit Card,Delhi,September,Non-Essential
+TXN0736,2025-03-13,U151,Food,Groceries,4512,Debit Card,Chennai,March,Non-Essential
+TXN0737,2025-01-10,U262,Healthcare,Medicine,4254,UPI,Delhi,January,Essential
+TXN0738,2025-10-30,U110,Entertainment,Games,1842,Debit Card,Delhi,October,Non-Essential
+TXN0739,2025-12-01,U194,Entertainment,Games,1317,Cash,Bangalore,December,Non-Essential
+TXN0740,2025-05-29,U219,Education,Stationery,1196,UPI,Mumbai,May,Essential
+TXN0741,2025-01-06,U258,Shopping,Accessories,2056,Credit Card,Delhi,January,Non-Essential
+TXN0742,2025-03-23,U245,Travel,Taxi,1567,Credit Card,Mumbai,March,Essential
+TXN0743,2025-04-23,U160,Shopping,Clothing,4094,UPI,Hyderabad,April,Non-Essential
+TXN0744,2025-01-22,U233,Shopping,Clothing,1793,Debit Card,Mumbai,January,Non-Essential
+TXN0745,2025-01-24,U267,Bills,Water,426,Debit Card,Chennai,January,Essential
+TXN0746,2025-11-21,U290,Healthcare,Insurance,2340,Debit Card,Delhi,November,Essential
+TXN0747,2025-03-31,U268,Entertainment,Streaming,3185,Cash,Hyderabad,March,Non-Essential
+TXN0748,2025-02-09,U165,Entertainment,Streaming,4332,Cash,Bangalore,February,Non-Essential
+TXN0749,2025-06-30,U225,Entertainment,Games,2926,Cash,Delhi,June,Non-Essential
+TXN0750,2025-03-13,U143,Food,Cafe,3703,Credit Card,Chennai,March,Non-Essential
+TXN0751,2025-05-24,U139,Entertainment,Streaming,1832,Credit Card,Bangalore,May,Non-Essential
+TXN0752,2025-03-02,U207,Shopping,Accessories,1986,Debit Card,Chennai,March,Non-Essential
+TXN0753,2025-09-03,U154,Bills,Internet,4024,Credit Card,Mumbai,September,Essential
+TXN0754,2025-01-23,U247,Food,Restaurant,1147,Credit Card,Bangalore,January,Non-Essential
+TXN0755,2025-01-21,U138,Healthcare,Insurance,4788,UPI,Bangalore,January,Essential
+TXN0756,2025-09-22,U254,Shopping,Clothing,3421,UPI,Hyderabad,September,Non-Essential
+TXN0757,2025-08-18,U224,Food,Restaurant,3961,Credit Card,Bangalore,August,Non-Essential
+TXN0758,2025-11-04,U250,Education,Course,1269,Credit Card,Delhi,November,Essential
+TXN0759,2025-05-16,U286,Healthcare,Insurance,1473,Debit Card,Mumbai,May,Essential
+TXN0760,2025-02-05,U197,Entertainment,Streaming,1982,Cash,Bangalore,February,Non-Essential
+TXN0761,2025-04-14,U230,Food,Restaurant,4382,Cash,Bangalore,April,Non-Essential
+TXN0762,2025-04-01,U258,Entertainment,Movies,3998,UPI,Delhi,April,Non-Essential
+TXN0763,2025-02-17,U269,Entertainment,Movies,4050,Credit Card,Delhi,February,Non-Essential
+TXN0764,2025-12-14,U234,Entertainment,Movies,3634,Cash,Hyderabad,December,Non-Essential
+TXN0765,2025-12-24,U210,Education,Books,4440,Credit Card,Mumbai,December,Essential
+TXN0766,2025-06-29,U290,Education,Course,4925,UPI,Mumbai,June,Essential
+TXN0767,2025-09-02,U122,Travel,Taxi,2004,Debit Card,Delhi,September,Essential
+TXN0768,2025-05-12,U102,Entertainment,Games,1648,UPI,Delhi,May,Non-Essential
+TXN0769,2025-09-24,U197,Entertainment,Movies,158,Credit Card,Hyderabad,September,Non-Essential
+TXN0770,2025-02-24,U210,Bills,Water,1367,Debit Card,Hyderabad,February,Essential
+TXN0771,2025-08-05,U194,Education,Stationery,4725,Debit Card,Mumbai,August,Essential
+TXN0772,2025-07-31,U243,Education,Books,4622,Cash,Bangalore,July,Essential
+TXN0773,2025-10-12,U165,Shopping,Accessories,4062,Debit Card,Delhi,October,Non-Essential
+TXN0774,2025-07-23,U269,Shopping,Accessories,1231,UPI,Bangalore,July,Non-Essential
+TXN0775,2025-03-24,U155,Bills,Internet,921,Cash,Hyderabad,March,Essential
+TXN0776,2025-11-11,U142,Education,Stationery,526,Cash,Chennai,November,Essential
+TXN0777,2025-03-16,U254,Education,Books,3963,Cash,Chennai,March,Essential
+TXN0778,2025-04-24,U121,Food,Groceries,3137,UPI,Mumbai,April,Non-Essential
+TXN0779,2025-12-02,U174,Bills,Internet,4368,UPI,Bangalore,December,Essential
+TXN0780,2025-08-13,U152,Healthcare,Doctor,187,Debit Card,Bangalore,August,Essential
+TXN0781,2025-09-19,U279,Food,Cafe,4325,Credit Card,Delhi,September,Non-Essential
+TXN0782,2025-01-19,U162,Travel,Bus,3046,UPI,Bangalore,January,Essential
+TXN0783,2025-07-24,U272,Food,Groceries,2992,Cash,Mumbai,July,Non-Essential
+TXN0784,2025-09-23,U289,Entertainment,Movies,225,UPI,Chennai,September,Non-Essential
+TXN0785,2025-10-14,U190,Entertainment,Games,4875,Debit Card,Hyderabad,October,Non-Essential
+TXN0786,2025-04-10,U204,Travel,Bus,3825,UPI,Hyderabad,April,Essential
+TXN0787,2025-09-17,U244,Travel,Taxi,972,UPI,Delhi,September,Essential
+TXN0788,2025-03-01,U166,Shopping,Electronics,4304,Debit Card,Mumbai,March,Non-Essential
+TXN0789,2025-09-05,U294,Bills,Internet,2092,Debit Card,Mumbai,September,Essential
+TXN0790,2025-10-28,U224,Healthcare,Doctor,324,UPI,Hyderabad,October,Essential
+TXN0791,2025-11-21,U274,Food,Groceries,1905,Credit Card,Hyderabad,November,Non-Essential
+TXN0792,2025-09-22,U103,Bills,Water,4488,Debit Card,Bangalore,September,Essential
+TXN0793,2025-07-24,U120,Shopping,Clothing,2901,Credit Card,Mumbai,July,Non-Essential
+TXN0794,2025-04-22,U169,Shopping,Electronics,4799,Credit Card,Bangalore,April,Non-Essential
+TXN0795,2025-04-13,U289,Bills,Internet,2023,Credit Card,Hyderabad,April,Essential
+TXN0796,2025-04-14,U259,Travel,Fuel,2145,Debit Card,Bangalore,April,Essential
+TXN0797,2025-03-03,U274,Education,Books,742,Cash,Delhi,March,Essential
+TXN0798,2025-01-22,U196,Food,Cafe,4050,Debit Card,Mumbai,January,Non-Essential
+TXN0799,2025-09-09,U296,Entertainment,Games,1598,Debit Card,Mumbai,September,Non-Essential
+TXN0800,2025-03-07,U235,Travel,Bus,543,Cash,Mumbai,March,Essential
+TXN0801,2025-09-15,U201,Entertainment,Movies,2944,Credit Card,Mumbai,September,Non-Essential
+TXN0802,2025-09-23,U181,Food,Cafe,3868,UPI,Chennai,September,Non-Essential
+TXN0803,2025-07-14,U126,Healthcare,Medicine,4859,Debit Card,Hyderabad,July,Essential
+TXN0804,2025-04-06,U168,Entertainment,Games,4593,Credit Card,Hyderabad,April,Non-Essential
+TXN0805,2025-06-25,U148,Bills,Internet,3097,Cash,Mumbai,June,Essential
+TXN0806,2025-12-25,U194,Travel,Taxi,3149,Cash,Hyderabad,December,Essential
+TXN0807,2025-10-20,U248,Bills,Electricity,1174,Credit Card,Chennai,October,Essential
+TXN0808,2025-05-01,U211,Healthcare,Doctor,4649,Cash,Bangalore,May,Essential
+TXN0809,2025-03-18,U103,Travel,Bus,3974,Credit Card,Mumbai,March,Essential
+TXN0810,2025-11-19,U237,Bills,Electricity,4335,Debit Card,Mumbai,November,Essential
+TXN0811,2025-10-15,U113,Shopping,Electronics,4751,Cash,Chennai,October,Non-Essential
+TXN0812,2025-01-31,U166,Healthcare,Medicine,1865,Cash,Chennai,January,Essential
+TXN0813,2025-06-21,U193,Bills,Internet,2228,Debit Card,Delhi,June,Essential
+TXN0814,2025-06-26,U206,Entertainment,Games,262,UPI,Hyderabad,June,Non-Essential
+TXN0815,2025-11-07,U248,Education,Stationery,1729,Credit Card,Hyderabad,November,Essential
+TXN0816,2025-12-11,U225,Shopping,Electronics,4281,Cash,Chennai,December,Non-Essential
+TXN0817,2025-05-27,U262,Bills,Internet,3899,Credit Card,Bangalore,May,Essential
+TXN0818,2025-08-04,U204,Healthcare,Doctor,4782,UPI,Chennai,August,Essential
+TXN0819,2025-04-27,U182,Travel,Taxi,2668,Debit Card,Hyderabad,April,Essential
+TXN0820,2025-07-22,U214,Entertainment,Streaming,2322,Debit Card,Delhi,July,Non-Essential
+TXN0821,2025-07-31,U148,Entertainment,Games,1470,UPI,Bangalore,July,Non-Essential
+TXN0822,2025-12-05,U291,Healthcare,Medicine,2161,UPI,Bangalore,December,Essential
+TXN0823,2025-02-22,U117,Travel,Taxi,882,Cash,Delhi,February,Essential
+TXN0824,2025-07-23,U296,Food,Restaurant,4392,UPI,Chennai,July,Non-Essential
+TXN0825,2025-03-21,U268,Shopping,Accessories,790,Cash,Hyderabad,March,Non-Essential
+TXN0826,2025-05-26,U261,Travel,Fuel,3730,Credit Card,Bangalore,May,Essential
+TXN0827,2025-01-15,U270,Entertainment,Movies,387,Debit Card,Hyderabad,January,Non-Essential
+TXN0828,2025-08-28,U170,Education,Course,4528,Cash,Bangalore,August,Essential
+TXN0829,2025-04-01,U253,Healthcare,Insurance,4940,Cash,Delhi,April,Essential
+TXN0830,2025-11-24,U180,Bills,Internet,4472,Debit Card,Mumbai,November,Essential
+TXN0831,2025-02-15,U179,Entertainment,Movies,3719,Debit Card,Mumbai,February,Non-Essential
+TXN0832,2025-06-05,U101,Shopping,Clothing,186,Credit Card,Hyderabad,June,Non-Essential
+TXN0833,2025-10-01,U277,Shopping,Electronics,168,Cash,Mumbai,October,Non-Essential
+TXN0834,2025-08-09,U253,Shopping,Clothing,2499,Credit Card,Chennai,August,Non-Essential
+TXN0835,2025-04-07,U244,Entertainment,Games,3472,Cash,Mumbai,April,Non-Essential
+TXN0836,2025-11-27,U197,Travel,Fuel,3292,Credit Card,Hyderabad,November,Essential
+TXN0837,2025-11-17,U233,Food,Groceries,2062,Debit Card,Hyderabad,November,Non-Essential
+TXN0838,2025-09-30,U206,Healthcare,Insurance,2302,Credit Card,Chennai,September,Essential
+TXN0839,2025-05-29,U264,Travel,Fuel,1004,Cash,Delhi,May,Essential
+TXN0840,2025-12-25,U149,Bills,Water,4130,Debit Card,Chennai,December,Essential
+TXN0841,2025-10-01,U148,Travel,Fuel,281,UPI,Hyderabad,October,Essential
+TXN0842,2025-08-13,U160,Shopping,Clothing,167,UPI,Bangalore,August,Non-Essential
+TXN0843,2025-04-22,U208,Food,Groceries,2900,Debit Card,Mumbai,April,Non-Essential
+TXN0844,2025-12-23,U185,Shopping,Electronics,359,UPI,Bangalore,December,Non-Essential
+TXN0845,2025-07-20,U240,Food,Groceries,684,Cash,Bangalore,July,Non-Essential
+TXN0846,2025-07-15,U132,Travel,Taxi,203,Credit Card,Mumbai,July,Essential
+TXN0847,2025-05-07,U151,Education,Course,374,Cash,Chennai,May,Essential
+TXN0848,2025-04-17,U200,Entertainment,Streaming,3973,Debit Card,Hyderabad,April,Non-Essential
+TXN0849,2025-01-22,U234,Travel,Bus,4602,UPI,Hyderabad,January,Essential
+TXN0850,2025-06-02,U193,Bills,Internet,1727,UPI,Bangalore,June,Essential
+TXN0851,2025-11-21,U184,Food,Restaurant,3656,UPI,Bangalore,November,Non-Essential
+TXN0852,2025-10-27,U202,Education,Course,1080,Credit Card,Chennai,October,Essential
+TXN0853,2025-12-20,U277,Food,Cafe,3993,Credit Card,Hyderabad,December,Non-Essential
+TXN0854,2025-05-08,U228,Education,Books,1391,UPI,Delhi,May,Essential
+TXN0855,2025-01-31,U192,Shopping,Accessories,589,Credit Card,Delhi,January,Non-Essential
+TXN0856,2025-03-06,U160,Education,Books,4096,Debit Card,Delhi,March,Essential
+TXN0857,2025-06-27,U288,Education,Stationery,3693,Credit Card,Chennai,June,Essential
+TXN0858,2025-07-03,U165,Healthcare,Doctor,1203,UPI,Mumbai,July,Essential
+TXN0859,2025-10-14,U239,Healthcare,Doctor,2514,Cash,Bangalore,October,Essential
+TXN0860,2025-10-06,U183,Entertainment,Movies,2948,Cash,Hyderabad,October,Non-Essential
+TXN0861,2025-10-11,U118,Education,Stationery,1413,Credit Card,Mumbai,October,Essential
+TXN0862,2025-10-05,U217,Shopping,Electronics,3107,UPI,Delhi,October,Non-Essential
+TXN0863,2025-04-05,U259,Bills,Internet,253,Debit Card,Delhi,April,Essential
+TXN0864,2025-02-02,U200,Travel,Taxi,4515,Credit Card,Delhi,February,Essential
+TXN0865,2025-10-10,U257,Healthcare,Doctor,1362,Debit Card,Hyderabad,October,Essential
+TXN0866,2025-06-14,U125,Bills,Internet,1004,UPI,Chennai,June,Essential
+TXN0867,2025-04-02,U152,Education,Books,356,UPI,Mumbai,April,Essential
+TXN0868,2025-01-17,U265,Travel,Fuel,4777,Cash,Mumbai,January,Essential
+TXN0869,2025-12-26,U166,Entertainment,Streaming,4935,UPI,Hyderabad,December,Non-Essential
+TXN0870,2025-02-06,U154,Travel,Bus,207,Cash,Chennai,February,Essential
+TXN0871,2025-02-01,U243,Bills,Internet,3056,Cash,Hyderabad,February,Essential
+TXN0872,2025-01-30,U236,Education,Stationery,2277,UPI,Chennai,January,Essential
+TXN0873,2025-02-09,U233,Education,Course,1868,UPI,Chennai,February,Essential
+TXN0874,2025-09-30,U149,Healthcare,Medicine,3256,Credit Card,Delhi,September,Essential
+TXN0875,2025-10-19,U243,Healthcare,Medicine,1565,Cash,Chennai,October,Essential
+TXN0876,2025-10-23,U273,Education,Stationery,3032,Cash,Mumbai,October,Essential
+TXN0877,2025-04-03,U203,Food,Restaurant,4605,Debit Card,Bangalore,April,Non-Essential
+TXN0878,2025-08-15,U181,Entertainment,Streaming,2986,Debit Card,Hyderabad,August,Non-Essential
+TXN0879,2025-08-09,U256,Bills,Internet,2749,Credit Card,Delhi,August,Essential
+TXN0880,2025-07-12,U291,Entertainment,Movies,4607,Debit Card,Hyderabad,July,Non-Essential
+TXN0881,2025-07-23,U286,Bills,Water,101,UPI,Hyderabad,July,Essential
+TXN0882,2025-09-23,U178,Entertainment,Movies,1206,UPI,Hyderabad,September,Non-Essential
+TXN0883,2025-06-11,U298,Travel,Fuel,277,Debit Card,Delhi,June,Essential
+TXN0884,2025-10-20,U140,Entertainment,Streaming,4782,UPI,Chennai,October,Non-Essential
+TXN0885,2025-03-21,U168,Bills,Water,1233,Debit Card,Delhi,March,Essential
+TXN0886,2025-05-12,U124,Travel,Fuel,2560,Cash,Delhi,May,Essential
+TXN0887,2025-02-09,U224,Travel,Bus,2759,Credit Card,Mumbai,February,Essential
+TXN0888,2025-12-26,U125,Education,Stationery,4820,Debit Card,Chennai,December,Essential
+TXN0889,2025-07-15,U300,Healthcare,Insurance,742,UPI,Hyderabad,July,Essential
+TXN0890,2025-08-02,U298,Shopping,Electronics,1087,Credit Card,Delhi,August,Non-Essential
+TXN0891,2025-11-20,U114,Food,Cafe,3233,Debit Card,Delhi,November,Non-Essential
+TXN0892,2025-10-04,U139,Food,Groceries,4727,Debit Card,Delhi,October,Non-Essential
+TXN0893,2025-03-20,U273,Healthcare,Medicine,513,Cash,Mumbai,March,Essential
+TXN0894,2025-10-22,U124,Education,Stationery,4234,Credit Card,Mumbai,October,Essential
+TXN0895,2025-03-17,U187,Shopping,Electronics,1182,UPI,Mumbai,March,Non-Essential
+TXN0896,2025-01-26,U203,Entertainment,Streaming,4590,Debit Card,Chennai,January,Non-Essential
+TXN0897,2025-08-11,U296,Bills,Internet,1168,Credit Card,Mumbai,August,Essential
+TXN0898,2025-09-07,U267,Entertainment,Movies,3338,Credit Card,Delhi,September,Non-Essential
+TXN0899,2025-09-26,U163,Entertainment,Streaming,2117,UPI,Hyderabad,September,Non-Essential
+TXN0900,2025-06-15,U123,Education,Course,4818,UPI,Mumbai,June,Essential
+TXN0901,2025-06-28,U183,Bills,Water,1660,Debit Card,Delhi,June,Essential
+TXN0902,2025-06-06,U190,Healthcare,Medicine,1486,Cash,Delhi,June,Essential
+TXN0903,2025-01-23,U152,Travel,Taxi,2012,Debit Card,Bangalore,January,Essential
+TXN0904,2025-02-13,U290,Education,Stationery,1020,UPI,Bangalore,February,Essential
+TXN0905,2025-05-28,U188,Entertainment,Movies,212,UPI,Hyderabad,May,Non-Essential
+TXN0906,2025-01-12,U154,Bills,Water,2818,Credit Card,Bangalore,January,Essential
+TXN0907,2025-05-13,U224,Entertainment,Streaming,4595,Credit Card,Chennai,May,Non-Essential
+TXN0908,2025-12-06,U112,Bills,Internet,4415,Debit Card,Bangalore,December,Essential
+TXN0909,2025-04-13,U114,Food,Groceries,2322,Cash,Chennai,April,Non-Essential
+TXN0910,2025-12-05,U270,Food,Groceries,2322,Debit Card,Chennai,December,Non-Essential
+TXN0911,2025-11-29,U160,Food,Groceries,3266,Cash,Delhi,November,Non-Essential
+TXN0912,2025-06-11,U253,Healthcare,Medicine,4070,UPI,Bangalore,June,Essential
+TXN0913,2025-08-23,U283,Travel,Bus,4693,UPI,Chennai,August,Essential
+TXN0914,2025-06-06,U226,Travel,Bus,2832,Cash,Bangalore,June,Essential
+TXN0915,2025-12-17,U191,Food,Groceries,2982,Debit Card,Bangalore,December,Non-Essential
+TXN0916,2025-02-01,U200,Entertainment,Games,2210,UPI,Delhi,February,Non-Essential
+TXN0917,2025-03-19,U201,Shopping,Clothing,2899,Credit Card,Chennai,March,Non-Essential
+TXN0918,2025-09-24,U207,Healthcare,Doctor,1963,Credit Card,Delhi,September,Essential
+TXN0919,2025-06-09,U215,Travel,Taxi,2797,Credit Card,Bangalore,June,Essential
+TXN0920,2025-10-25,U276,Healthcare,Medicine,4534,Credit Card,Bangalore,October,Essential
+TXN0921,2025-12-28,U135,Shopping,Accessories,4391,Cash,Bangalore,December,Non-Essential
+TXN0922,2025-03-22,U118,Healthcare,Insurance,2700,UPI,Bangalore,March,Essential
+TXN0923,2025-01-16,U206,Shopping,Clothing,2710,Cash,Hyderabad,January,Non-Essential
+TXN0924,2025-11-23,U139,Bills,Internet,2342,Credit Card,Chennai,November,Essential
+TXN0925,2025-01-14,U256,Travel,Fuel,2286,Credit Card,Delhi,January,Essential
+TXN0926,2025-12-18,U192,Travel,Fuel,313,UPI,Mumbai,December,Essential
+TXN0927,2025-11-06,U283,Travel,Bus,3940,Debit Card,Bangalore,November,Essential
+TXN0928,2025-09-09,U136,Education,Course,3981,Credit Card,Bangalore,September,Essential
+TXN0929,2025-07-29,U170,Travel,Fuel,222,Cash,Bangalore,July,Essential
+TXN0930,2025-04-14,U117,Healthcare,Insurance,1775,Credit Card,Mumbai,April,Essential
+TXN0931,2025-09-08,U218,Education,Stationery,2761,Credit Card,Mumbai,September,Essential
+TXN0932,2025-11-08,U285,Bills,Electricity,3216,Debit Card,Mumbai,November,Essential
+TXN0933,2025-10-20,U238,Entertainment,Streaming,4964,UPI,Delhi,October,Non-Essential
+TXN0934,2025-08-22,U163,Food,Groceries,447,Cash,Chennai,August,Non-Essential
+TXN0935,2025-09-22,U149,Entertainment,Games,503,Debit Card,Mumbai,September,Non-Essential
+TXN0936,2025-05-27,U143,Bills,Water,3879,Cash,Hyderabad,May,Essential
+TXN0937,2025-12-20,U137,Entertainment,Movies,4335,Cash,Mumbai,December,Non-Essential
+TXN0938,2025-09-14,U147,Food,Cafe,1027,Credit Card,Mumbai,September,Non-Essential
+TXN0939,2025-08-19,U146,Bills,Water,304,Cash,Delhi,August,Essential
+TXN0940,2025-08-21,U165,Healthcare,Medicine,838,Debit Card,Bangalore,August,Essential
+TXN0941,2025-03-05,U130,Healthcare,Insurance,847,Cash,Hyderabad,March,Essential
+TXN0942,2025-12-29,U287,Food,Cafe,3246,Credit Card,Mumbai,December,Non-Essential
+TXN0943,2025-01-23,U186,Entertainment,Games,1499,Credit Card,Bangalore,January,Non-Essential
+TXN0944,2025-04-02,U208,Education,Books,520,Debit Card,Hyderabad,April,Essential
+TXN0945,2025-05-28,U131,Healthcare,Doctor,1580,Credit Card,Bangalore,May,Essential
+TXN0946,2025-05-10,U218,Food,Cafe,200,Cash,Mumbai,May,Non-Essential
+TXN0947,2025-11-08,U161,Entertainment,Movies,4142,Credit Card,Delhi,November,Non-Essential
+TXN0948,2025-08-21,U214,Healthcare,Doctor,3459,UPI,Delhi,August,Essential
+TXN0949,2025-05-06,U172,Entertainment,Movies,4583,Credit Card,Chennai,May,Non-Essential
+TXN0950,2025-01-29,U110,Travel,Fuel,2959,Credit Card,Chennai,January,Essential
+TXN0951,2025-11-05,U185,Healthcare,Insurance,2544,UPI,Chennai,November,Essential
+TXN0952,2025-04-02,U273,Food,Groceries,1421,Debit Card,Delhi,April,Non-Essential
+TXN0953,2025-12-25,U247,Healthcare,Insurance,4973,Credit Card,Mumbai,December,Essential
+TXN0954,2025-07-04,U124,Healthcare,Insurance,393,Debit Card,Hyderabad,July,Essential
+TXN0955,2025-02-04,U241,Shopping,Electronics,3600,UPI,Hyderabad,February,Non-Essential
+TXN0956,2025-03-04,U185,Bills,Electricity,2348,Cash,Delhi,March,Essential
+TXN0957,2025-04-18,U128,Travel,Bus,576,UPI,Mumbai,April,Essential
+TXN0958,2025-11-06,U210,Healthcare,Insurance,2452,Debit Card,Hyderabad,November,Essential
+TXN0959,2025-11-16,U134,Entertainment,Streaming,2998,Cash,Delhi,November,Non-Essential
+TXN0960,2025-09-12,U147,Healthcare,Insurance,4134,Credit Card,Hyderabad,September,Essential
+TXN0961,2025-03-02,U220,Travel,Fuel,296,UPI,Bangalore,March,Essential
+TXN0962,2025-08-01,U112,Education,Stationery,3491,Debit Card,Hyderabad,August,Essential
+TXN0963,2025-04-19,U264,Entertainment,Streaming,192,Credit Card,Hyderabad,April,Non-Essential
+TXN0964,2025-06-07,U230,Shopping,Clothing,2559,Debit Card,Chennai,June,Non-Essential
+TXN0965,2025-06-20,U202,Food,Cafe,2896,UPI,Bangalore,June,Non-Essential
+TXN0966,2025-06-23,U222,Travel,Taxi,4024,UPI,Bangalore,June,Essential
+TXN0967,2025-11-18,U238,Bills,Electricity,3873,Debit Card,Mumbai,November,Essential
+TXN0968,2025-01-29,U177,Education,Course,4368,Debit Card,Delhi,January,Essential
+TXN0969,2025-04-17,U276,Entertainment,Movies,4830,Debit Card,Hyderabad,April,Non-Essential
+TXN0970,2025-05-24,U187,Food,Restaurant,355,Cash,Delhi,May,Non-Essential
+TXN0971,2025-10-20,U148,Education,Books,3291,UPI,Hyderabad,October,Essential
+TXN0972,2025-12-30,U170,Healthcare,Doctor,359,Cash,Chennai,December,Essential
+TXN0973,2025-07-10,U178,Bills,Electricity,3802,Credit Card,Delhi,July,Essential
+TXN0974,2025-02-27,U110,Shopping,Clothing,3165,Credit Card,Chennai,February,Non-Essential
+TXN0975,2025-01-13,U229,Bills,Internet,4053,Credit Card,Bangalore,January,Essential
+TXN0976,2025-09-26,U299,Shopping,Electronics,2642,Debit Card,Bangalore,September,Non-Essential
+TXN0977,2025-09-22,U153,Education,Books,1187,UPI,Mumbai,September,Essential
+TXN0978,2025-09-25,U102,Bills,Internet,1048,Debit Card,Chennai,September,Essential
+TXN0979,2025-02-14,U220,Healthcare,Insurance,2830,UPI,Chennai,February,Essential
+TXN0980,2025-06-09,U248,Entertainment,Streaming,284,Debit Card,Bangalore,June,Non-Essential
+TXN0981,2025-04-09,U171,Shopping,Clothing,2447,Debit Card,Mumbai,April,Non-Essential
+TXN0982,2025-05-20,U141,Healthcare,Medicine,1323,Debit Card,Chennai,May,Essential
+TXN0983,2025-10-14,U127,Food,Cafe,4311,Credit Card,Delhi,October,Non-Essential
+TXN0984,2025-06-13,U137,Shopping,Accessories,2320,Debit Card,Delhi,June,Non-Essential
+TXN0985,2025-02-06,U257,Travel,Fuel,2650,Debit Card,Delhi,February,Essential
+TXN0986,2025-03-08,U221,Bills,Electricity,337,UPI,Chennai,March,Essential
+TXN0987,2025-02-14,U201,Bills,Electricity,3593,Credit Card,Delhi,February,Essential
+TXN0988,2025-12-20,U258,Entertainment,Streaming,3752,Debit Card,Hyderabad,December,Non-Essential
+TXN0989,2025-12-10,U121,Shopping,Clothing,4470,Cash,Delhi,December,Non-Essential
+TXN0990,2025-12-24,U125,Travel,Fuel,3936,Cash,Hyderabad,December,Essential
+TXN0991,2025-12-30,U221,Healthcare,Insurance,3912,Credit Card,Bangalore,December,Essential
+TXN0992,2025-05-13,U201,Travel,Bus,3077,Credit Card,Hyderabad,May,Essential
+TXN0993,2025-08-21,U108,Education,Course,4093,UPI,Mumbai,August,Essential
+TXN0994,2025-09-03,U144,Food,Groceries,3878,Debit Card,Hyderabad,September,Non-Essential
+TXN0995,2025-03-07,U127,Entertainment,Streaming,4261,Cash,Chennai,March,Non-Essential
+TXN0996,2025-11-29,U178,Shopping,Accessories,681,Cash,Mumbai,November,Non-Essential
+TXN0997,2025-05-03,U241,Entertainment,Games,2096,Credit Card,Mumbai,May,Non-Essential
+TXN0998,2025-06-24,U278,Bills,Electricity,1805,Cash,Mumbai,June,Essential
+TXN0999,2025-10-06,U145,Entertainment,Games,2034,UPI,Delhi,October,Non-Essential
+TXN1000,2025-02-28,U253,Education,Course,4951,Cash,Hyderabad,February,Essential
